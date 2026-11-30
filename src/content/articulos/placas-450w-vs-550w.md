@@ -179,5 +179,11 @@ fuentes:
 <p>No te dejes llevar por los vatios de cada placa. Pide a dos instaladores un plano del tejado con la potencia total que cabe, el modelo exacto de panel con su eficiencia y el precio por Wp de toda la instalación. Si los dos llegan a una potencia parecida, quédate con el que te dé mejor garantía y servicio, sea cual sea el tamaño de la placa.</p>
 </div>
 
+<div class="caso">
+<strong>Caso práctico: la casa de ejemplo</strong>
+<p class="caso-nota">Es una vivienda inventada que uso en todos los artículos para que veas los números aplicados: una casa adosada de 90 m² en las afueras de Madrid, con caldera de gas, radiadores, cuatro personas y 3.500 kWh de luz al año. Todas sus cifras son supuestos.</p>
+<p>Para la casa de ejemplo calculo 8 placas de 450 W, es decir, 3,6 kWp. Con placas de 550 W bastarían 7 (3,85 kWp), pero cada una mide unos 2,3 m de largo. Con unos 4,7-4,8 m² por kWp, cualquiera de las dos opciones ocupa unos 17-18 m² del faldón sur. Elegiría la que mejor encaje en el tejado, porque el precio por vatio es casi igual.</p>
+</div>
+
 <h2 id="conclusion">Conclusión</h2>
 <p>Entre una placa de 450 W y una de 550 W, la diferencia está en el tamaño y el peso, no en la producción por metro cuadrado: los modelos que he comparado tienen eficiencias de alrededor del 21 % y ocupan unos 4,7-4,8 m² por kWp. El precio por vatio también es casi igual. Las placas de 400-450 W encajan mejor en tejados pequeños o irregulares y permiten ajustar mejor la potencia; las de 500-550 W reducen piezas en tejados grandes y despejados. Decide con el plano de tu tejado y compara presupuestos por kWp totales y precio por Wp. Si quieres saber cuánto te costará todo, empieza por el <a href="/placas-solares/precio-placas-solares/">precio de las placas solares en 2026</a> y la <a href="/placas-solares/legalizar-placas-solares/">legalización de la instalación</a>.</p>

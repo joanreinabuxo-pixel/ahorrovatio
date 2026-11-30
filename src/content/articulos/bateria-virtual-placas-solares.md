@@ -4,7 +4,7 @@ h1: "Batería virtual para placas solares: qué es, cómo funciona y qué comerc
 descripcion: "Qué es la batería virtual, en qué se diferencia de la compensación de excedentes, y qué ofrecen Endesa, Repsol e Iberdrola: cuota, precio del excedente y caducidad del saldo."
 categoria: tarifas-luz
 fecha: 2026-11-24
-actualizado: 2026-11-26
+actualizado: 2026-11-30
 publicado: true
 pilar: false
 relacionados:
@@ -164,6 +164,12 @@ fuentes:
 <li><strong>Atarse a una tarifa cara para tener batería virtual.</strong> Si el kWh que compras es mucho más caro que en otra oferta, pierdes por un lado lo que ganas por el otro. Compara con <a href="/tarifas-luz/pvpc-vs-mercado-libre-placas/">PVPC o mercado libre con placas</a>.</li>
 <li><strong>Pensar que sustituye a una batería física.</strong> No te da energía de noche; solo te devuelve euros. Lo comparo con detalle en <a href="/placas-solares/bateria-fisica-o-virtual/">batería física o virtual</a>.</li>
 </ul>
+
+<div class="caso">
+<strong>Caso práctico: la casa de ejemplo</strong>
+<p class="caso-nota">Es una vivienda inventada que uso en todos los artículos para que veas los números aplicados: una casa adosada de 90 m² en las afueras de Madrid, con caldera de gas, radiadores, cuatro personas y 3.500 kWh de luz al año. Todas sus cifras son supuestos.</p>
+<p>En verano, la casa de ejemplo vierte mucho más de lo que compra, así que con la compensación simplificada parte de ese excedente se pierde cada mes. Por eso, para ella miraría una tarifa con batería virtual. Antes de elegir, compararía tres cosas: la cuota mensual, el precio al que se paga el excedente y si el saldo caduca a los dos o a los cinco años.</p>
+</div>
 
 <h2 id="conclusion">Conclusión</h2>
 <p>La batería virtual guarda en euros el excedente que la compensación simplificada no puede descontar en el mes, para usarlo en facturas posteriores. Compensa si te sobra mucho excedente en verano, por ejemplo porque nadie está en casa de día o tienes muchas placas para tu consumo. Si consumes casi todo lo que produces, la cuota puede comerse lo que guardas. Antes de contratarla, mira tus facturas de verano, suma la cuota de un año y compara el precio del kWh y del excedente de la oferta completa. Para ver cómo encaja con el resto de opciones, tienes la guía de <a href="/tarifas-luz/tarifas-luz-compensacion-excedentes/">tarifas de luz con compensación de excedentes</a> y el cálculo de la <a href="/placas-solares/amortizacion-placas-solares/">amortización de las placas</a>.</p>

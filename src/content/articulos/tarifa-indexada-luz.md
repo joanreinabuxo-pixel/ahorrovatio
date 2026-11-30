@@ -233,5 +233,11 @@ fuentes:
 
 <div class="callout"><p><strong>Mi consejo:</strong> antes de cambiarte, suma lo que pagaste de energía en tus últimas doce facturas y compáralo con lo que habrías pagado con la otra opción. Si te cambias a una indexada, apunta en el calendario revisar la factura cada tres meses: es la forma de no llevarte un susto en invierno. Y si no quieres estar pendiente, un precio fijo bajo y sin permanencia es una opción igual de válida. Tienes más ideas en <a href="/ahorro-hogar/bajar-factura-luz/">cómo bajar la factura de la luz</a>.</p></div>
 
+<div class="caso">
+<strong>Caso práctico: la casa de ejemplo</strong>
+<p class="caso-nota">Es una vivienda inventada que uso en todos los artículos para que veas los números aplicados: una casa adosada de 90 m² en las afueras de Madrid, con caldera de gas, radiadores, cuatro personas y 3.500 kWh de luz al año. Todas sus cifras son supuestos.</p>
+<p>La casa de ejemplo ya tiene una tarifa indexada: el PVPC. Con los datos de este artículo, en 2026 le habría salido más barato que una oferta fija de 0,1849 €/kWh de enero a agosto, y más caro en septiembre y octubre. Como puede mover la lavadora y el lavavajillas a las horas baratas, para ella tiene sentido seguir en el PVPC mientras no ponga placas.</p>
+</div>
+
 <h2 id="conclusion">Conclusión</h2>
 <p>Una tarifa indexada te cobra el kWh según el mercado mayorista, más peajes, cargos y el margen de la compañía. En 2026 fue más barata que una oferta fija de 0,1849 €/kWh durante ocho de los diez primeros meses, pero el precio subió con fuerza en otoño. Compensa si puedes consumir en las horas baratas, si aceptas facturas variables y si eliges una oferta con un margen claro y sin permanencia. Si prefieres tranquilidad, un buen precio fijo te evita sorpresas. Tienes más guías sobre tarifas en la sección de <a href="/tarifas-luz/">tarifas de luz</a>.</p>

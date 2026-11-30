@@ -4,7 +4,7 @@ h1: "Bonificación del IBI por placas solares en Barcelona: cuánto es y cómo p
 descripcion: "La bonificación del IBI por placas solares en Barcelona: 50 % durante 3 años en viviendas, el plazo de 6 y 12 meses, los límites, los documentos y un ejemplo con números."
 categoria: subvenciones
 fecha: 2026-11-24
-actualizado: 2026-11-26
+actualizado: 2026-11-30
 publicado: true
 pilar: false
 relacionados:
@@ -192,6 +192,12 @@ fuentes:
 <div class="callout">
 <strong>Mi consejo</strong>
 <p>Apunta el día en que el instalador solicita la legalización y pide la bonificación ese mismo mes. Son tres años de descuento en lugar de dos, y en el ejemplo, 300 € más por hacer el trámite a tiempo.</p>
+</div>
+
+<div class="caso">
+<strong>Caso práctico: la casa de ejemplo</strong>
+<p class="caso-nota">Es una vivienda inventada que uso en todos los artículos para que veas los números aplicados: una casa adosada de 90 m² en las afueras de Madrid, con caldera de gas, radiadores, cuatro personas y 3.500 kWh de luz al año. Todas sus cifras son supuestos.</p>
+<p>Si la casa de ejemplo estuviera en Barcelona y pidiera la bonificación en los 6 meses siguientes, se ahorraría el 50 % de sus 450 € de IBI durante 3 años: 225 € × 3 = 675 €. Está muy por debajo del coste de las placas (4.320 €), así que el tope no le afecta. Si la pidiera entre los 6 y los 12 meses, serían solo 2 años: 450 €.</p>
 </div>
 
 <h2 id="conclusion">Conclusión</h2>

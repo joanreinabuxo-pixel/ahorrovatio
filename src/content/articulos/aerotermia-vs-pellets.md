@@ -4,7 +4,7 @@ h1: "Aerotermia o estufa de pellets: qué sale más barato al mes"
 descripcion: "Aerotermia frente a estufa de pellets: gasto al año y al mes según la OCU, precio del saco, coste del kWh de calor de cada una, instalación, mantenimiento y cuándo compensa cada opción."
 categoria: aerotermia
 fecha: 2026-11-26
-actualizado: 2026-11-26
+actualizado: 2026-11-30
 publicado: true
 pilar: false
 relacionados:
@@ -215,6 +215,12 @@ fuentes:
 <div class="callout">
 <strong>Mi consejo</strong>
 <p>Antes de decidir, haz la cuenta del kWh de calor con tus precios: el de tu saco de pellets o del granel de tu zona, y el de tu factura de la luz con impuestos. Es una división en dos líneas y te dice más que cualquier comparativa general.</p>
+</div>
+
+<div class="caso">
+<strong>Caso práctico: la casa de ejemplo</strong>
+<p class="caso-nota">Es una vivienda inventada que uso en todos los artículos para que veas los números aplicados: una casa adosada de 90 m² en las afueras de Madrid, con caldera de gas, radiadores, cuatro personas y 3.500 kWh de luz al año. Todas sus cifras son supuestos.</p>
+<p>La casa de ejemplo quiere calentar toda la casa y el agua. Una estufa de pellets solo calentaría el salón, y con los datos de la OCU gasta unos 440 € al año, más que los 256 € de su caldera de gas. Para ella, el pellet no sale a cuenta. Tendría más sentido en una casa sin gas que hoy calienta con gasóleo o radiadores eléctricos.</p>
 </div>
 
 <h2 id="conclusion">Conclusión</h2>

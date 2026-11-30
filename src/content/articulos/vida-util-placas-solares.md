@@ -186,5 +186,11 @@ fuentes:
 <p>Antes de firmar, pide al instalador una tabla con cada equipo (placas, inversor, batería si la hay y la propia instalación) y, para cada uno, los años de garantía y qué cubren. Guárdala con las facturas. Y apunta cada año la producción total que marca la aplicación: es la mejor forma de saber si tus placas envejecen como deben.</p>
 </div>
 
+<div class="caso">
+<strong>Caso práctico: la casa de ejemplo</strong>
+<p class="caso-nota">Es una vivienda inventada que uso en todos los artículos para que veas los números aplicados: una casa adosada de 90 m² en las afueras de Madrid, con caldera de gas, radiadores, cuatro personas y 3.500 kWh de luz al año. Todas sus cifras son supuestos.</p>
+<p>Las 8 placas de la casa de ejemplo producirían unos 5.836 kWh el primer año. Perdiendo un 0,5 % al año, en el año 25 seguirían dando cerca del 89 %, unos 5.190 kWh. En el presupuesto a largo plazo contaría con cambiar el inversor una o dos veces, porque dura unos 10 años según la OCU.</p>
+</div>
+
 <h2 id="conclusion">Conclusión</h2>
 <p>Las placas solares duran de 25 a 30 años o más y pierden en torno a un 0,5 % de producción al año, así que en el año 25 producen todavía cerca del 89 % del primero. Lo que hay que cambiar antes es el inversor, unos 10 años según la OCU, y la batería si la tienes, de 10 a 15 años. Las garantías habituales son de 10-12 años para defectos y de 25 años para el rendimiento, pero cambian mucho según la marca: compáralas en cada presupuesto. Con estos datos, haz tus cuentas con el <a href="/placas-solares/precio-placas-solares/">precio de las placas solares</a> y no olvides los pasos para <a href="/placas-solares/legalizar-placas-solares/">legalizar la instalación</a>.</p>

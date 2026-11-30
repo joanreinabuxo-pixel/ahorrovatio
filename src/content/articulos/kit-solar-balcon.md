@@ -4,7 +4,7 @@ h1: "Kits solares para balcón: qué dice la normativa en España y si salen ren
 descripcion: "Cuánto cuesta un kit solar de balcón, cuánto produce y en cuántos años se paga según la OCU, qué condiciones de seguridad y legales hay que cumplir en España y cuándo compensa."
 categoria: placas-solares
 fecha: 2026-11-24
-actualizado: 2026-11-26
+actualizado: 2026-11-30
 publicado: true
 pilar: false
 relacionados:
@@ -175,6 +175,12 @@ fuentes:
 <div class="callout">
 <strong>Mi consejo</strong>
 <p>Antes de comprar, mira durante unos días cuántas horas de sol directo le dan a tu balcón y consulta en tu comunidad autónoma qué trámite piden. Si el sitio tiene sol de mediodía y en casa hay consumo de día, un kit de 400 Wp es una forma barata de empezar con el autoconsumo.</p>
+</div>
+
+<div class="caso">
+<strong>Caso práctico: la casa de ejemplo</strong>
+<p class="caso-nota">Es una vivienda inventada que uso en todos los artículos para que veas los números aplicados: una casa adosada de 90 m² en las afueras de Madrid, con caldera de gas, radiadores, cuatro personas y 3.500 kWh de luz al año. Todas sus cifras son supuestos.</p>
+<p>La casa de ejemplo tiene tejado propio, así que para ella un kit de balcón no es la mejor opción: con una instalación completa de 3,6 kWp aprovecha mucho más. Si fuera un piso de alquiler sin tejado, en cambio, un kit de 400 Wp (450-800 €, según la OCU) sería una forma razonable de empezar, cubriendo hasta un 16 % del consumo.</p>
 </div>
 
 <h2 id="conclusion">Conclusión</h2>

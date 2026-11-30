@@ -181,5 +181,11 @@ fuentes:
 <p>Antes de elegir equipo, decide dónde irá la unidad exterior y mira a qué distancia queda la ventana más cercana, tuya o de un vecino. Pide al instalador la presión sonora del modelo a 3 metros en modo normal y nocturno, y la potencia sonora. Si vives en un bloque, comenta tus planes con la comunidad antes de instalar: es mucho más barato hablarlo antes que moverla después.</p>
 </div>
 
+<div class="caso">
+<strong>Caso práctico: la casa de ejemplo</strong>
+<p class="caso-nota">Es una vivienda inventada que uso en todos los artículos para que veas los números aplicados: una casa adosada de 90 m² en las afueras de Madrid, con caldera de gas, radiadores, cuatro personas y 3.500 kWh de luz al año. Todas sus cifras son supuestos.</p>
+<p>En la casa de ejemplo, la unidad exterior iría en el patio trasero, que linda con el de los vecinos. Antes de instalarla miraría la ordenanza de ruido del ayuntamiento y pediría al instalador que la pusiera lejos de las ventanas de los dormitorios, propios y ajenos, y sobre soportes antivibración. Con 43-47 dB(A) a 3 metros, como la Vaillant de este artículo, la distancia importa.</p>
+</div>
+
 <h2 id="conclusion">Conclusión</h2>
 <p>La aerotermia hace ruido sobre todo en la unidad exterior: unos 43-47 dB(A) a 3 metros en modo normal en la Vaillant aroTHERM pure, y bastante menos en algunos modelos nuevos con modo nocturno. La unidad interior es silenciosa. No hay un límite único: lo fija la ordenanza de tu ayuntamiento, y además, si molesta gravemente a los vecinos, un juez puede obligarte a moverla aunque cumpla los decibelios. Elige un modelo silencioso, colócalo en un sitio abierto y lejos de los dormitorios, y habla con la comunidad antes de instalar. Si todavía estás decidiendo, empieza por <a href="/aerotermia/que-es-aerotermia-precio/">qué es la aerotermia y cuánto cuesta</a>.</p>

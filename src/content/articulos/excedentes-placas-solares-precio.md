@@ -4,7 +4,7 @@ h1: "Por qué te pagan tan poco por los excedentes y cómo evitarlo"
 descripcion: "Por qué el kWh que viertes vale tres veces menos que el que compras, por qué se pierde excedente en verano y las cinco formas de sacarle más partido, con números."
 categoria: tarifas-luz
 fecha: 2026-11-24
-actualizado: 2026-11-26
+actualizado: 2026-11-30
 publicado: true
 pilar: false
 relacionados:
@@ -161,6 +161,12 @@ fuentes:
 <div class="callout">
 <strong>Mi consejo</strong>
 <p>Antes de cambiar de tarifa o comprar nada, prueba un mes a poner la lavadora, el lavavajillas y el termo en las horas centrales del día. Compara la factura con la del mismo mes del año anterior: es la forma más barata de cobrar más por tus placas.</p>
+</div>
+
+<div class="caso">
+<strong>Caso práctico: la casa de ejemplo</strong>
+<p class="caso-nota">Es una vivienda inventada que uso en todos los artículos para que veas los números aplicados: una casa adosada de 90 m² en las afueras de Madrid, con caldera de gas, radiadores, cuatro personas y 3.500 kWh de luz al año. Todas sus cifras son supuestos.</p>
+<p>La casa de ejemplo verterá unos 3.500 kWh al año. A 0,06 € son unos 210 €. Si consigue usar en casa 1.000 kWh de ese excedente, poniendo la lavadora, el lavavajillas y la secadora a mediodía, cada uno de esos kWh vale 0,1849 € en lugar de 0,06 €. Son unos 125 € más al año solo cambiando de hora.</p>
 </div>
 
 <h2 id="conclusion">Conclusión</h2>

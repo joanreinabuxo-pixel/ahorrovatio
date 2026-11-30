@@ -191,5 +191,11 @@ fuentes:
 <p>Antes de decidir, apunta cuánto gastaste el último año en calefacción y agua caliente con tu sistema actual. Si vienes del gasóleo, del propano o de radiadores eléctricos, la aerotermia casi seguro te compensa. Si vienes del gas natural con una caldera moderna, valora la aerotermia solo si tienes placas solares, si tu caldera ya hay que cambiarla o si también quieres frío en verano. En cualquier caso, pide que el presupuesto incluya el cálculo de consumo anual con tu casa y tu clima, no con un ejemplo genérico.</p>
 </div>
 
+<div class="caso">
+<strong>Caso práctico: la casa de ejemplo</strong>
+<p class="caso-nota">Es una vivienda inventada que uso en todos los artículos para que veas los números aplicados: una casa adosada de 90 m² en las afueras de Madrid, con caldera de gas, radiadores, cuatro personas y 3.500 kWh de luz al año. Todas sus cifras son supuestos.</p>
+<p>Para la casa de ejemplo, que calienta con gas natural, la ventaja de la eficiencia casi no se nota en la factura: con los datos de la OCU, 270 € al año con aerotermia frente a 256 € con gas. En cambio, sí le afectan dos desventajas: el precio de la obra y que probablemente tendría que subir la potencia de luz desde sus 4,6 kW.</p>
+</div>
+
 <h2 id="conclusion">Conclusión</h2>
 <p>La aerotermia es muy eficiente, da calefacción, agua caliente y frío con el mismo equipo y gasta mucho menos que el gasóleo o los radiadores eléctricos: unos 270 € al año frente a 746-747 € en el ejemplo de la OCU. Sus inconvenientes son el precio de instalación, del orden de 8.000 a 11.000 €, el espacio y el ruido de la unidad exterior, la posible subida de potencia y el peor rendimiento con mucho frío o con radiadores antiguos. Compensa sobre todo si vienes de un sistema caro; frente a una caldera de gas moderna, apenas. Haz la cuenta con tu gasto real y repasa el <a href="/aerotermia/precio-aerotermia-casa-120m2/">precio de la aerotermia en una casa de 120 m²</a>.</p>

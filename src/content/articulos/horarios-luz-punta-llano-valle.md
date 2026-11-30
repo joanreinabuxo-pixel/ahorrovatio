@@ -4,7 +4,7 @@ h1: "Horarios de la luz en 2026: horas punta, llano y valle (y cuánto ahorras c
 descripcion: "Las horas punta, llano y valle de la tarifa 2.0TD en 2026, los fines de semana y festivos que cuentan como valle, Ceuta y Melilla, cuánto cuesta cada periodo según el BOE y cuánto ahorras moviendo consumos."
 categoria: tarifas-luz
 fecha: 2026-11-26
-actualizado: 2026-11-26
+actualizado: 2026-11-30
 publicado: true
 pilar: false
 relacionados:
@@ -195,6 +195,12 @@ fuentes:
 <div class="callout">
 <strong>Mi consejo</strong>
 <p>Mira en el área de clientes de tu distribuidora qué parte de tu consumo cae en punta. Si es más de un tercio y tienes una tarifa por periodos, programar la lavadora, el lavavajillas y el termo es el ahorro más fácil que vas a conseguir: no cuesta nada y se nota cada mes.</p>
+</div>
+
+<div class="caso">
+<strong>Caso práctico: la casa de ejemplo</strong>
+<p class="caso-nota">Es una vivienda inventada que uso en todos los artículos para que veas los números aplicados: una casa adosada de 90 m² en las afueras de Madrid, con caldera de gas, radiadores, cuatro personas y 3.500 kWh de luz al año. Todas sus cifras son supuestos.</p>
+<p>La casa de ejemplo tiene el PVPC, así que los horarios sí le afectan. Si pasa la lavadora, el lavavajillas y la secadora a la noche o al fin de semana, y eso supone unos 600 kWh al año (supuesto), ahorra unos 56 € solo en peajes y cargos (600 × 0,094 €). Cuando tenga placas, cambiará la cuenta: entonces le convendrá ponerlos a mediodía, aunque sean horas punta, porque gastará su propia energía.</p>
 </div>
 
 <h2 id="conclusion">Conclusión</h2>

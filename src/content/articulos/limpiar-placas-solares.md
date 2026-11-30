@@ -187,5 +187,11 @@ fuentes:
 <p>Apunta en una hoja la producción de cada mes y compárala con la del mismo mes del año anterior. Si baja sin una razón clara de tiempo, revisa las placas desde abajo o con unos prismáticos. Si ves suciedad pegada y están en un tejado, llama a un profesional y pídele que revise también anclajes y conexiones. Si no, deja que la lluvia haga su trabajo.</p>
 </div>
 
+<div class="caso">
+<strong>Caso práctico: la casa de ejemplo</strong>
+<p class="caso-nota">Es una vivienda inventada que uso en todos los artículos para que veas los números aplicados: una casa adosada de 90 m² en las afueras de Madrid, con caldera de gas, radiadores, cuatro personas y 3.500 kWh de luz al año. Todas sus cifras son supuestos.</p>
+<p>La casa de ejemplo está cerca de Madrid, donde llueve poco en verano y hay polvo. Para ella no fijaría una fecha: miraría la producción en la aplicación del inversor y, si en un mes soleado baja mucho respecto al año anterior, limpiaría las placas con agua y un cepillo suave a primera hora, una o dos veces al año como mucho.</p>
+</div>
+
 <h2 id="conclusion">Conclusión</h2>
 <p>Las placas solares se limpian con agua limpia, mejor desmineralizada, y una esponja o un cepillo suave, a primera hora o al atardecer, sin presión, sin abrasivos y sin disolventes. La frecuencia depende de tu zona: en sitios lluviosos basta con una revisión al año; en zonas secas, con polvo o calima, una o dos limpiezas. La suciedad puede restar del 10 al 30 % según Repsol, pero una limpieza profesional de unos 100 € solo compensa si la pérdida es importante. Deja el tejado a los profesionales y guía tus decisiones por la producción real. Para saber cuánto deberías producir, revisa el <a href="/placas-solares/precio-placas-solares/">precio y la producción de las placas solares</a>.</p>

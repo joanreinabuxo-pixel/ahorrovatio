@@ -4,7 +4,7 @@ h1: "Cuánto consume la aerotermia al mes en euros y cómo calcular el de tu cas
 descripcion: "Cuánto gasta la aerotermia al mes y al año, con la fórmula para calcularlo con tu certificado energético, un ejemplo en Madrid con datos de la OCU y qué lo hace subir."
 categoria: aerotermia
 fecha: 2026-11-24
-actualizado: 2026-11-26
+actualizado: 2026-11-30
 publicado: true
 pilar: false
 relacionados:
@@ -170,6 +170,12 @@ fuentes:
 <li><strong>Comparar con la factura de gas sin el término fijo.</strong> Si das de baja el gas, ese fijo desaparece y también cuenta como ahorro.</li>
 </ul>
 <p>Si quieres repasar todo lo que puedes recortar en la factura además de la calefacción, tienes la guía de <a href="/ahorro-hogar/bajar-factura-luz/">cómo bajar la factura de la luz</a>.</p>
+
+<div class="caso">
+<strong>Caso práctico: la casa de ejemplo</strong>
+<p class="caso-nota">Es una vivienda inventada que uso en todos los artículos para que veas los números aplicados: una casa adosada de 90 m² en las afueras de Madrid, con caldera de gas, radiadores, cuatro personas y 3.500 kWh de luz al año. Todas sus cifras son supuestos.</p>
+<p>La casa de ejemplo tiene 90 m² en la zona climática D, el mismo caso que la comparativa de la OCU: unos 270 € al año de calefacción con aerotermia, unos 55 € al mes en invierno. Pero tiene radiadores, no suelo radiante, así que yo contaría con hasta un 35 % más, unos 365 € al año, más el agua caliente.</p>
+</div>
 
 <h2 id="conclusion">Conclusión</h2>
 <p>Con los datos de la OCU, la aerotermia gasta unos 270 € al año en calefacción en una vivienda de 90 m² en Madrid, unos 54 € al mes si lo repartes en cinco meses de invierno. Con suelo radiante puede quedarse por debajo; con radiadores a 55 °C, sube alrededor de un 35 %. Para tu casa, saca la demanda de calefacción del certificado energético, divídela por el SCOP del equipo a la temperatura que vas a usar y multiplica por el precio de tu kWh. Y si quieres que gaste menos, ajusta la curva climática, baja un grado el termostato y, si tienes placas, haz que trabaje en las horas de sol.</p>

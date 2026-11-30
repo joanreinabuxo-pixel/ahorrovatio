@@ -4,7 +4,7 @@ h1: "Aerotermia con suelo radiante: precio, rendimiento y cuándo compensa"
 descripcion: "Cuánto cuesta instalar suelo radiante con aerotermia por metro cuadrado, cuánto se gasta frente a los radiadores, si sirve para refrescar en verano, qué suelos admite y cuándo compensa en una reforma."
 categoria: aerotermia
 fecha: 2026-11-26
-actualizado: 2026-11-26
+actualizado: 2026-11-30
 publicado: true
 pilar: false
 relacionados:
@@ -198,6 +198,12 @@ fuentes:
 <div class="callout">
 <strong>Mi consejo</strong>
 <p>Si vas a hacer una reforma completa del suelo, pide dos presupuestos: aerotermia con suelo radiante y aerotermia con radiadores de baja temperatura. Pide en los dos la temperatura del agua de diseño y el rendimiento estacional del equipo a esa temperatura. Con esos datos verás cuánto te cuesta de más cada opción y cuánto ahorrarás al año, y podrás decidir con números.</p>
+</div>
+
+<div class="caso">
+<strong>Caso práctico: la casa de ejemplo</strong>
+<p class="caso-nota">Es una vivienda inventada que uso en todos los artículos para que veas los números aplicados: una casa adosada de 90 m² en las afueras de Madrid, con caldera de gas, radiadores, cuatro personas y 3.500 kWh de luz al año. Todas sus cifras son supuestos.</p>
+<p>La casa de ejemplo tiene radiadores. Poner suelo radiante en sus 90 m² a unos 80 €/m², el precio de la OCU, serían unos 7.200 € solo de suelo, sin quitar el pavimento viejo. Si ahorrara unos 117 € al año, como en el ejemplo de este artículo, tardaría más de 60 años en recuperarlo. Solo lo haría si tuviera que levantar los suelos por una reforma.</p>
 </div>
 
 <h2 id="conclusion">Conclusión</h2>

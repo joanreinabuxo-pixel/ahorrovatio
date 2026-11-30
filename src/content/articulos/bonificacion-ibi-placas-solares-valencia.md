@@ -4,7 +4,7 @@ h1: "Bonificación del IBI por placas solares en Valencia: cuánto es y cuántos
 descripcion: "La bonificación del IBI por placas solares en la ciudad de Valencia en 2026: 50 % en viviendas, de 1 a 10 años según el valor catastral, con un tope del 20 % del coste. Requisitos, documentos y ejemplos."
 categoria: subvenciones
 fecha: 2026-11-24
-actualizado: 2026-11-26
+actualizado: 2026-11-30
 publicado: true
 pilar: false
 relacionados:
@@ -199,6 +199,12 @@ fuentes:
 <div class="callout">
 <strong>Mi consejo</strong>
 <p>Pide la bonificación en cuanto tengas el certificado de la instalación y la factura desglosada. Y haz la cuenta con el 20 % del coste: es la cifra real que vas a recibir en total, mucho más que los años de la tabla.</p>
+</div>
+
+<div class="caso">
+<strong>Caso práctico: la casa de ejemplo</strong>
+<p class="caso-nota">Es una vivienda inventada que uso en todos los artículos para que veas los números aplicados: una casa adosada de 90 m² en las afueras de Madrid, con caldera de gas, radiadores, cuatro personas y 3.500 kWh de luz al año. Todas sus cifras son supuestos.</p>
+<p>Si la casa de ejemplo estuviera en Valencia, con un valor catastral de 100.000 € le tocarían 7 años de bonificación del 50 %: 225 € al año sobre sus 450 € de IBI. Pero el tope del 20 % de sus placas (4.320 €) es de 864 €. Lo alcanzaría en el cuarto año (225 × 3 = 675 €, y 189 € el cuarto). De los 7 años, en la práctica aprovecharía 4.</p>
 </div>
 
 <h2 id="conclusion">Conclusión</h2>

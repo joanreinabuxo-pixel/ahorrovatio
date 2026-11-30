@@ -4,7 +4,7 @@ h1: "Aerotermia con radiadores convencionales: ¿funciona bien o es un error?"
 descripcion: "Cuándo funciona la aerotermia con los radiadores que ya tienes: temperatura de impulsión, COP según fichas técnicas, la prueba con tu caldera y un ejemplo de consumo."
 categoria: aerotermia
 fecha: 2026-11-24
-actualizado: 2026-11-26
+actualizado: 2026-11-30
 publicado: true
 pilar: false
 relacionados:
@@ -182,6 +182,12 @@ fuentes:
 <li><strong>Olvidar el agua caliente</strong>: si el equipo también hace el agua caliente sanitaria, el consumo anual sube. Para ver cuánto se va cada mes, mira <a href="/aerotermia/consumo-aerotermia-mes/">el consumo de la aerotermia al mes</a>.</li>
 <li><strong>No pedir las ayudas antes de la obra</strong>. Algunas exigen solicitarlas o tener el certificado energético antes de empezar; revisa las <a href="/subvenciones/ayudas-placas-solares-aerotermia/">ayudas para placas solares y aerotermia</a>.</li>
 </ul>
+
+<div class="caso">
+<strong>Caso práctico: la casa de ejemplo</strong>
+<p class="caso-nota">Es una vivienda inventada que uso en todos los artículos para que veas los números aplicados: una casa adosada de 90 m² en las afueras de Madrid, con caldera de gas, radiadores, cuatro personas y 3.500 kWh de luz al año. Todas sus cifras son supuestos.</p>
+<p>La casa de ejemplo tiene radiadores de aluminio y una caldera de gas de 15 años. Antes de pedir presupuestos de aerotermia, haría la prueba de este artículo: bajar la caldera a 50 °C un día frío de enero. Si la casa llega a 20 °C, los radiadores sirven. Si no llega, toca mirar radiadores más grandes o un equipo de alta temperatura, y eso hay que sumarlo al precio.</p>
+</div>
 
 <h2 id="conclusion">Conclusión</h2>
 <p>La aerotermia con radiadores convencionales no es un error si tus radiadores calientan la casa con agua a 50–55 °C. Lo compruebas gratis bajando la caldera a 50 °C durante dos días fríos. Si la prueba sale bien, una aerotermia normal te sirve, aunque gaste algo más que con suelo radiante. Si sale mal, cambia solo los radiadores que no llegan, mejora el aislamiento o pide un equipo de alta temperatura. Y si vas a poner placas, suma este consumo para saber <a href="/placas-solares/cuantas-placas-con-aerotermia/">cuántas placas necesitas con aerotermia</a>.</p>

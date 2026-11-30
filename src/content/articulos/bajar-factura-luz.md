@@ -4,7 +4,7 @@ h1: "Cómo bajar la factura de la luz en casa: guía completa con números"
 descripcion: "Cómo bajar la factura de la luz: entender la factura, ajustar la potencia, elegir tarifa, el bono social de 2026 y los hábitos que más ahorran, con ejemplos."
 categoria: ahorro-hogar
 fecha: 2026-11-24
-actualizado: 2026-11-26
+actualizado: 2026-11-30
 publicado: true
 pilar: true
 relacionados:
@@ -245,6 +245,12 @@ fuentes:
 <li><strong>Subir el termostato a tope para que caliente antes.</strong> No calienta más rápido; solo gasta más.</li>
 <li><strong>Dar por hecho que no tienes derecho al bono social</strong> sin comprobar los requisitos.</li>
 </ul>
+
+<div class="caso">
+<strong>Caso práctico: la casa de ejemplo</strong>
+<p class="caso-nota">Es una vivienda inventada que uso en todos los artículos para que veas los números aplicados: una casa adosada de 90 m² en las afueras de Madrid, con caldera de gas, radiadores, cuatro personas y 3.500 kWh de luz al año. Todas sus cifras son supuestos.</p>
+<p>En la casa de ejemplo empezaría por lo gratis. Primero revisaría si los 4,6 kW de potencia hacen falta, mirando el máximo de potencia en la web de la distribuidora. Después compararía el PVPC con el comparador de la CNMC. En calefacción, bajar el termostato de 21 a 20 °C ahorra un 7 % según el IDAE: sobre los 256 € de gas del ejemplo de la OCU, unos 18 € al año. Y pondría la lavadora en frío o a 30 °C siempre que se pueda.</p>
+</div>
 
 <h2 id="conclusion">Conclusión</h2>
 <p>La factura de la luz se baja en dos tiempos. Primero, lo gratis: ajustar la potencia a lo que de verdad usas, comparar tu tarifa con el comparador de la CNMC, comprobar si tienes derecho al bono social y mover los consumos grandes a las horas baratas. Solo eso puede ahorrar decenas de euros al año sin cambiar nada en casa. Después, si quieres más, vienen las inversiones: placas solares si tienes tejado y consumo de día, aerotermia si vienes del gasóleo o de los radiadores eléctricos, y aislamiento si la casa pierde calor. Empieza por la factura de este mes: mira la potencia y el precio del kWh, y sigue el plan de diez pasos. Si ya tienes placas, el siguiente paso es elegir bien la <a href="/tarifas-luz/tarifas-luz-compensacion-excedentes/">tarifa con compensación de excedentes</a> y entender <a href="/tarifas-luz/factura-luz-autoconsumo/">tu factura con autoconsumo</a>.</p>

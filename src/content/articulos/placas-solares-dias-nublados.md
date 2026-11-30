@@ -4,7 +4,7 @@ h1: "Placas solares en días nublados o de lluvia: cuánto producen de verdad"
 descripcion: "Cuánto producen las placas solares con nubes, lluvia o nieve, qué dicen Endesa, Repsol, la AIE y la OCU, cuánto producen al año en Bilbao o A Coruña frente a Sevilla y si compensan en zonas nubladas."
 categoria: placas-solares
 fecha: 2026-11-26
-actualizado: 2026-11-26
+actualizado: 2026-11-30
 publicado: true
 pilar: false
 relacionados:
@@ -188,6 +188,12 @@ fuentes:
 <div class="callout">
 <strong>Mi consejo</strong>
 <p>Si vives en el norte, pide al instalador que te enseñe la producción estimada mes a mes con PVGIS para tu tejado, no una cifra media de España. Con ese dato y tus facturas, sabrás si la instalación se paga en 8 años o en 12, y podrás decidir con números.</p>
+</div>
+
+<div class="caso">
+<strong>Caso práctico: la casa de ejemplo</strong>
+<p class="caso-nota">Es una vivienda inventada que uso en todos los artículos para que veas los números aplicados: una casa adosada de 90 m² en las afueras de Madrid, con caldera de gas, radiadores, cuatro personas y 3.500 kWh de luz al año. Todas sus cifras son supuestos.</p>
+<p>La casa de ejemplo está cerca de Madrid: con el dato de PVGIS de 1.621 kWh por kWp, sus 3,6 kWp producirían unos 5.836 kWh al año. Si estuviera en Bilbao, con 1.170 kWh por kWp, serían unos 4.212 kWh: un 28 % menos, pero suficiente para cubrir buena parte de sus 3.500 kWh de consumo.</p>
 </div>
 
 <h2 id="conclusion">Conclusión</h2>

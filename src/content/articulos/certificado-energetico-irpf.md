@@ -4,7 +4,7 @@ h1: "Certificado energético antes y después de la obra: cómo usarlo para dedu
 descripcion: "Los dos certificados de eficiencia energética que pide Hacienda para deducir el 20 %, 40 % o 60 % en la Renta: plazos de 2026, el límite de dos años, el registro, qué mide cada uno y un calendario para no perder la deducción."
 categoria: subvenciones
 fecha: 2026-11-24
-actualizado: 2026-11-26
+actualizado: 2026-11-30
 publicado: true
 pilar: false
 relacionados:
@@ -169,6 +169,12 @@ fuentes:
 <div class="callout">
 <strong>Mi consejo</strong>
 <p>Encarga el certificado de antes en cuanto empieces a pensar en la obra y pide al técnico una estimación de la mejora. Si es una vivienda y estamos a final de 2026, no firmes nada sin confirmar que el certificado final puede estar expedido y registrado antes del 31 de diciembre.</p>
+</div>
+
+<div class="caso">
+<strong>Caso práctico: la casa de ejemplo</strong>
+<p class="caso-nota">Es una vivienda inventada que uso en todos los artículos para que veas los números aplicados: una casa adosada de 90 m² en las afueras de Madrid, con caldera de gas, radiadores, cuatro personas y 3.500 kWh de luz al año. Todas sus cifras son supuestos.</p>
+<p>Para la casa de ejemplo, que tiene la letra E (supuesto), el orden sería: certificado de antes ya, presupuesto de las placas con una estimación de la mejora, obra pagada por transferencia y certificado de después registrado antes del 31 de diciembre de 2026. Si los dos certificados cuestan 300 € y las placas 4.320 €, la base es de 4.620 €, y con el tramo del 40 % se deduce 1.848 €.</p>
 </div>
 
 <h2 id="conclusion">Conclusión</h2>

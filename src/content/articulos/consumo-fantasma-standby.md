@@ -4,7 +4,7 @@ h1: "Consumo fantasma: cuánto gastan los aparatos en standby y cómo cortarlo"
 descripcion: "Cuánto gasta en euros al año cada aparato en modo espera, con datos de la OCU, cómo medir el consumo fantasma de tu casa y cómo cortarlo sin complicarte."
 categoria: ahorro-hogar
 fecha: 2026-11-24
-actualizado: 2026-11-26
+actualizado: 2026-11-30
 publicado: true
 pilar: false
 relacionados:
@@ -181,6 +181,12 @@ fuentes:
 <div class="callout">
 <strong>Mi consejo</strong>
 <p>Esta noche, antes de dormir, apaga todo lo que puedas. Mañana, mira en el área de clientes de tu distribuidora el consumo de madrugada y compáralo con otro día normal. Así sabrás en un día cuánto te cuesta el consumo fantasma.</p>
+</div>
+
+<div class="caso">
+<strong>Caso práctico: la casa de ejemplo</strong>
+<p class="caso-nota">Es una vivienda inventada que uso en todos los artículos para que veas los números aplicados: una casa adosada de 90 m² en las afueras de Madrid, con caldera de gas, radiadores, cuatro personas y 3.500 kWh de luz al año. Todas sus cifras son supuestos.</p>
+<p>En la casa de ejemplo, el salón tiene televisor, consola, router y equipo de música, y en el estudio hay un ordenador con impresora. Con una regleta con interruptor en el salón y otra en el estudio, apagando por la noche todo menos el router, el ahorro sería parecido al del ejemplo de este artículo: unos 44 € al año, con dos regletas que se pagan en pocos meses.</p>
 </div>
 
 <h2 id="conclusion">Conclusión</h2>

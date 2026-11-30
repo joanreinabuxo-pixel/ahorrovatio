@@ -182,5 +182,11 @@ fuentes:
 <p>Antes de pedir presupuestos, mira tu tejado a distintas horas y apunta qué sombras caen y hacia dónde miran las zonas libres. Si no hay sombras y todo mira al mismo lado, pide un inversor híbrido aunque no pongas batería todavía: te deja la puerta abierta. Si hay sombras o varias orientaciones, pide a cada instalador una propuesta con microinversores u optimizadores y el cálculo de producción de cada opción.</p>
 </div>
 
+<div class="caso">
+<strong>Caso práctico: la casa de ejemplo</strong>
+<p class="caso-nota">Es una vivienda inventada que uso en todos los artículos para que veas los números aplicados: una casa adosada de 90 m² en las afueras de Madrid, con caldera de gas, radiadores, cuatro personas y 3.500 kWh de luz al año. Todas sus cifras son supuestos.</p>
+<p>Las 8 placas de la casa de ejemplo van en un solo faldón orientado al sur y sin sombras. En ese caso basta con un inversor string, que es la opción más barata. Si pensara poner batería más adelante, elegiría directamente un inversor híbrido. Los microinversores los dejaría para tejados con sombras o con varias orientaciones.</p>
+</div>
+
 <h2 id="conclusion">Conclusión</h2>
 <p>El inversor string es la opción más sencilla y barata para un tejado despejado con todas las placas en la misma orientación, y si es híbrido te permite añadir una batería. Los microinversores compensan cuando hay sombras, varias orientaciones o quieres ampliar poco a poco, porque cada placa trabaja por su cuenta y puedes ver su producción. En precio de equipos, unos microinversores Hoymiles para 10 placas cuestan algo parecido a un inversor híbrido de 5 kW, mientras que los Enphase cuestan más del doble. Decide según tu tejado y tus planes de batería, y compara el precio total por Wp. Para ver si te compensa la instalación, haz las cuentas con la guía de <a href="/placas-solares/amortizacion-placas-solares/">amortización de las placas solares</a>, y si vives en un bloque, mira las opciones de <a href="/placas-solares/placas-solares-comunidad-vecinos/">placas en la comunidad de vecinos</a>.</p>

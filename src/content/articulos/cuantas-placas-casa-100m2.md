@@ -4,7 +4,7 @@ h1: "Cuántas placas solares necesito para una casa de 100 m² en España"
 descripcion: "Calcula cuántas placas necesita una casa de 100 m² a partir de tu consumo en kWh y de lo que produce un panel en tu ciudad según PVGIS, con tabla y ejemplo."
 categoria: placas-solares
 fecha: 2026-11-24
-actualizado: 2026-11-26
+actualizado: 2026-11-30
 publicado: true
 pilar: false
 relacionados:
@@ -181,6 +181,12 @@ fuentes:
 <div class="callout">
 <strong>Antes de pedir presupuesto</strong>
 <p>Ten a mano tu consumo anual, la orientación de tu tejado y si piensas electrificar algo más. Con esos tres datos, cualquier instalador te podrá dar una propuesta ajustada. Para una primera estimación, prueba la <a href="/calculadoras/">calculadora solar</a>.</p>
+</div>
+
+<div class="caso">
+<strong>Caso práctico: la casa de ejemplo</strong>
+<p class="caso-nota">Es una vivienda inventada que uso en todos los artículos para que veas los números aplicados: una casa adosada de 90 m² en las afueras de Madrid, con caldera de gas, radiadores, cuatro personas y 3.500 kWh de luz al año. Todas sus cifras son supuestos.</p>
+<p>La casa de ejemplo consume 3.500 kWh al año y está cerca de Madrid. Con la tabla de este artículo le tocarían unas 5 placas de 450 Wp. Como estudia pasarse a aerotermia, yo dejaría margen y pondría 8 placas (3,6 kWp), que es lo que sale en el artículo de <a href="/placas-solares/cuantas-placas-con-aerotermia/">cuántas placas con aerotermia</a>.</p>
 </div>
 
 <h2 id="conclusion">Conclusión</h2>

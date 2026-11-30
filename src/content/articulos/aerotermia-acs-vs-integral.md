@@ -196,5 +196,11 @@ fuentes:
 <p>Si tu problema es solo el termo eléctrico, cambia el termo: un termo de aerotermia bien colocado es de las mejoras que más rápido se pagan en una casa. Si además vas a cambiar la calefacción, pide presupuestos de aerotermia integral y compara con la suma de un termo de aerotermia y un split. Pide siempre el precio instalado, el rendimiento del equipo y el espacio que necesita. Y antes de firmar, comprueba con tus facturas cuánto te cuesta hoy el agua caliente: es la cifra que te dirá cuánto vas a ahorrar de verdad.</p>
 </div>
 
+<div class="caso">
+<strong>Caso práctico: la casa de ejemplo</strong>
+<p class="caso-nota">Es una vivienda inventada que uso en todos los artículos para que veas los números aplicados: una casa adosada de 90 m² en las afueras de Madrid, con caldera de gas, radiadores, cuatro personas y 3.500 kWh de luz al año. Todas sus cifras son supuestos.</p>
+<p>La casa de ejemplo calienta el agua con la misma caldera de gas que la calefacción, así que no tiene un termo eléctrico que sustituir. Para ella, una aerotermia solo para ACS no tiene mucho sentido. Si algún día cambia de sistema, sería por una aerotermia integral, cuando la caldera llegue al final de su vida.</p>
+</div>
+
 <h2 id="conclusion">Conclusión</h2>
 <p>La aerotermia solo para ACS es un termo con bomba de calor: cuesta de unos 729 a 1.395 € el aparato y gasta hasta un 75 % menos que un termo eléctrico, unos 300 € menos al año sin impuestos en mi ejemplo para cuatro personas. La aerotermia integral da agua caliente, calefacción y frío, pero cuesta del orden de 6.000 a 11.000 € y necesita una unidad exterior y emisores adecuados. Elige la de ACS si solo quieres sustituir un termo eléctrico, y la integral si vas a cambiar todo el sistema. Si quieres cubrir su consumo con energía propia, mira <a href="/placas-solares/cuantas-placas-con-aerotermia/">cuántas placas necesitas con aerotermia</a>.</p>

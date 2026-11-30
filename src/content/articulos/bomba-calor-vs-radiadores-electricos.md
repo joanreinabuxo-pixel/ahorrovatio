@@ -4,7 +4,7 @@ h1: "Bomba de calor aire-aire o radiadores eléctricos: qué gasta menos en invi
 descripcion: "Split con bomba de calor frente a radiadores eléctricos: gasto al año y al mes según la OCU, por qué la bomba de calor gasta unas cuatro veces menos, cuánto cuesta instalarla, en cuántos años se recupera y cuándo compensa."
 categoria: ahorro-hogar
 fecha: 2026-11-26
-actualizado: 2026-11-26
+actualizado: 2026-11-30
 publicado: true
 pilar: false
 relacionados:
@@ -178,6 +178,12 @@ fuentes:
 <div class="callout">
 <strong>Mi consejo</strong>
 <p>Si ya tienes un aire acondicionado con bomba de calor en el salón, haz una prueba de un mes: úsalo en lugar del radiador y compara la factura con la del mismo mes del año anterior. Es la forma más rápida y barata de comprobar cuánto ahorras de verdad en tu casa.</p>
+</div>
+
+<div class="caso">
+<strong>Caso práctico: la casa de ejemplo</strong>
+<p class="caso-nota">Es una vivienda inventada que uso en todos los artículos para que veas los números aplicados: una casa adosada de 90 m² en las afueras de Madrid, con caldera de gas, radiadores, cuatro personas y 3.500 kWh de luz al año. Todas sus cifras son supuestos.</p>
+<p>La casa de ejemplo no usa radiadores eléctricos, pero imagina que tiene uno en el estudio. Si pusiera allí un split con bomba de calor, con la proporción de la OCU (185 € frente a 747 € al año en un piso entero) gastaría unas cuatro veces menos por el mismo calor. Para calentar una habitación suelta en otoño, el split también le sale más barato que encender toda la caldera.</p>
 </div>
 
 <h2 id="conclusion">Conclusión</h2>

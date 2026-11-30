@@ -4,7 +4,7 @@ h1: "Cómo calcular la amortización de una instalación fotovoltaica, paso a pa
 descripcion: "La fórmula para saber en cuántos años se pagan tus placas solares, con un ejemplo en Madrid, tablas según el autoconsumo y el precio de la luz, y qué ayudas acortan el plazo."
 categoria: placas-solares
 fecha: 2026-11-24
-actualizado: 2026-11-26
+actualizado: 2026-11-30
 publicado: true
 pilar: false
 relacionados:
@@ -193,6 +193,12 @@ fuentes:
 <div class="callout">
 <strong>Mi consejo</strong>
 <p>Haz la cuenta con tres porcentajes de autoconsumo (30, 40 y 50 %) en lugar de uno. Si con el más bajo los años te siguen pareciendo razonables, la instalación tiene sentido. Si solo sale bien con el más alto, revisa el tamaño o tus hábitos antes de firmar.</p>
+</div>
+
+<div class="caso">
+<strong>Caso práctico: la casa de ejemplo</strong>
+<p class="caso-nota">Es una vivienda inventada que uso en todos los artículos para que veas los números aplicados: una casa adosada de 90 m² en las afueras de Madrid, con caldera de gas, radiadores, cuatro personas y 3.500 kWh de luz al año. Todas sus cifras son supuestos.</p>
+<p>Las 8 placas de la casa de ejemplo (3,6 kWp, 4.320 €) producirían unos 5.836 kWh al año con el dato de PVGIS para Madrid. Si aprovecha el 40 % en el momento (2.334 kWh a 0,1849 €), ahorra unos 432 €, y la compensación de los excedentes a 0,06 € añade hasta unos 210 €, menos en verano por el tope mensual. Con unos 600 € de ahorro al año, se paga en unos 7 años, y en algo más de 4 con la deducción del IRPF del 40 %.</p>
 </div>
 
 <h2 id="conclusion">Conclusión</h2>

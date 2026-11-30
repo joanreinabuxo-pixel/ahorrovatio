@@ -4,7 +4,7 @@ h1: "Cómo entender la factura de la luz con autoconsumo, línea a línea"
 descripcion: "Qué significa cada línea de la factura de la luz cuando tienes placas solares: energía comprada, excedentes compensados, potencia, impuestos y por qué nunca llega a cero, con un ejemplo con números."
 categoria: tarifas-luz
 fecha: 2026-11-24
-actualizado: 2026-11-26
+actualizado: 2026-11-30
 publicado: true
 pilar: false
 relacionados:
@@ -183,6 +183,12 @@ fuentes:
 <div class="callout">
 <strong>Mi consejo</strong>
 <p>Guarda las facturas de un año entero y apunta, mes a mes, los kWh comprados, los vertidos y si la energía ha quedado a cero. Con esa tabla sabrás en cinco minutos si necesitas otra tarifa o una batería virtual.</p>
+</div>
+
+<div class="caso">
+<strong>Caso práctico: la casa de ejemplo</strong>
+<p class="caso-nota">Es una vivienda inventada que uso en todos los artículos para que veas los números aplicados: una casa adosada de 90 m² en las afueras de Madrid, con caldera de gas, radiadores, cuatro personas y 3.500 kWh de luz al año. Todas sus cifras son supuestos.</p>
+<p>En la factura de la casa de ejemplo hay una línea que no cambia con placas: la potencia. Con 4,6 kW al precio de Endesa Solar Plus (34,188 € por kW y año, sin impuestos), son unos 157 € al año, unos 13 € al mes antes de impuestos. Las placas reducen el término de energía, pero esa parte se paga siempre.</p>
 </div>
 
 <h2 id="conclusion">Conclusión</h2>

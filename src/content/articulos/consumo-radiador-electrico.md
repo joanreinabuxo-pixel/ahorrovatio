@@ -4,7 +4,7 @@ h1: "Cuánto gasta un radiador eléctrico al mes: tabla en euros y cómo calcula
 descripcion: "Cuánto gasta al mes un radiador eléctrico de 1.000, 1.500, 2.000 o 2.500 W según las horas de uso, con impuestos, cómo calcular el tuyo, el mito del bajo consumo y qué alternativas gastan menos."
 categoria: ahorro-hogar
 fecha: 2026-11-26
-actualizado: 2026-11-26
+actualizado: 2026-11-30
 publicado: true
 pilar: false
 relacionados:
@@ -208,6 +208,12 @@ fuentes:
 <div class="callout">
 <strong>Mi consejo</strong>
 <p>Pon un enchufe medidor en el radiador que más usas durante una semana fría. Multiplica los kWh por cuatro y por tu precio del kWh: sabrás lo que te cuesta de verdad al mes. Con ese número, decidir si te compensa un split con bomba de calor es una cuenta, no una corazonada.</p>
+</div>
+
+<div class="caso">
+<strong>Caso práctico: la casa de ejemplo</strong>
+<p class="caso-nota">Es una vivienda inventada que uso en todos los artículos para que veas los números aplicados: una casa adosada de 90 m² en las afueras de Madrid, con caldera de gas, radiadores, cuatro personas y 3.500 kWh de luz al año. Todas sus cifras son supuestos.</p>
+<p>Supón que en el estudio de la casa de ejemplo hay un radiador eléctrico de 1.500 W que se enciende 2 horas al día. Son 1,5 × 2 × 30 = 90 kWh al mes. A 0,1849 €/kWh, unos 16,60 € sin impuestos, y unos 21 € con el impuesto eléctrico y el IVA, con la misma cuenta que el ejemplo de este artículo.</p>
 </div>
 
 <h2 id="conclusion">Conclusión</h2>

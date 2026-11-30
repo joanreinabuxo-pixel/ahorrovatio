@@ -4,7 +4,7 @@ h1: "Termo eléctrico o calentador de gas: cuál gasta menos al año"
 descripcion: "Cuánto consume al año un termo eléctrico y cuánto un calentador de gas para la misma agua caliente, con la TUR de gas de octubre de 2026, qué capacidad necesitas, cuánto duran y cuándo conviene cada uno."
 categoria: ahorro-hogar
 fecha: 2026-11-26
-actualizado: 2026-11-26
+actualizado: 2026-11-30
 publicado: true
 pilar: false
 relacionados:
@@ -206,6 +206,12 @@ fuentes:
 <div class="callout">
 <strong>Mi consejo</strong>
 <p>Si ya tienes gas en casa, el calentador suele ser la opción más barata de usar. Si no lo tienes, antes de contratarlo prueba a programar el termo en horas valle y a bajar su temperatura: con esos dos cambios el ahorro puede ser suficiente para no complicarte con una instalación de gas. Y si tienes o vas a poner placas solares, el termo se convierte en una forma muy útil de aprovechar tu propia energía.</p>
+</div>
+
+<div class="caso">
+<strong>Caso práctico: la casa de ejemplo</strong>
+<p class="caso-nota">Es una vivienda inventada que uso en todos los artículos para que veas los números aplicados: una casa adosada de 90 m² en las afueras de Madrid, con caldera de gas, radiadores, cuatro personas y 3.500 kWh de luz al año. Todas sus cifras son supuestos.</p>
+<p>La casa de ejemplo calienta el agua con su caldera de gas y son cuatro personas, como el ejemplo de este artículo. Con esas cifras, el gas le cuesta unos 128 € al año frente a unos 451 € de un termo eléctrico. Mientras no tenga placas, no tendría sentido pasar a un termo. Con placas, un termo que se calentara a mediodía sí sería una opción a estudiar.</p>
 </div>
 
 <h2 id="conclusion">Conclusión</h2>

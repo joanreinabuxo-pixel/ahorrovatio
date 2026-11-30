@@ -4,7 +4,7 @@ h1: "Aerotermia o caldera de gas: comparativa de consumo y coste en invierno"
 descripcion: "Aerotermia frente a caldera de gas natural de condensación: gasto anual según la OCU, coste de instalación, cuándo compensa cambiar y cuándo es mejor quedarse con el gas."
 categoria: aerotermia
 fecha: 2026-11-24
-actualizado: 2026-11-26
+actualizado: 2026-11-30
 publicado: true
 pilar: false
 relacionados:
@@ -164,6 +164,12 @@ fuentes:
 </div>
 
 <p><strong>Te puede interesar:</strong> <a href="/ahorro-hogar/termostatos-inteligentes-aerotermia/">termostatos inteligentes para aerotermia</a>, que ayudan a que el equipo trabaje a la temperatura más baja posible.</p>
+
+<div class="caso">
+<strong>Caso práctico: la casa de ejemplo</strong>
+<p class="caso-nota">Es una vivienda inventada que uso en todos los artículos para que veas los números aplicados: una casa adosada de 90 m² en las afueras de Madrid, con caldera de gas, radiadores, cuatro personas y 3.500 kWh de luz al año. Todas sus cifras son supuestos.</p>
+<p>Supongamos que la caldera de gas de la casa de ejemplo se estropea. Con las cifras de la OCU, una caldera nueva cuesta unos 2.195 € y la aerotermia unos 10.700 €. Aunque reste la deducción del IRPF del 40 % (3.000 €), la aerotermia sale 5.505 € más cara, y gasta casi lo mismo al año (270 € frente a 256 €). Sin placas solares, en esta casa elegiría la caldera. Con placas, la cuenta empezaría a cambiar.</p>
+</div>
 
 <h2 id="conclusion">Conclusión</h2>
 <p>Frente a una caldera de gas natural de condensación, la aerotermia gasta casi lo mismo en energía, unos 270 € al año frente a 256 € en el caso de la OCU. Lo que las separa es la instalación: unos 10.700 € frente a 2.195 €. Si tu caldera de gas funciona bien y no tienes placas, quedarte con el gas y regularlo bien suele ser lo más barato. Si la caldera está al final de su vida, si tienes o vas a poner placas, o si vienes del gasóleo o de la electricidad directa, la aerotermia merece un estudio serio con presupuestos y ayudas en la mano.</p>

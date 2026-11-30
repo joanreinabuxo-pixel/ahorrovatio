@@ -4,7 +4,7 @@ h1: "PVPC o mercado libre si tienes placas solares: cuál te conviene"
 descripcion: "Cómo se pagan los excedentes en el PVPC y en el mercado libre, qué pasó con los precios en 2026 y un ejemplo con números de julio y enero para decidir qué tarifa te conviene con placas."
 categoria: tarifas-luz
 fecha: 2026-11-24
-actualizado: 2026-11-26
+actualizado: 2026-11-30
 publicado: true
 pilar: false
 relacionados:
@@ -210,6 +210,12 @@ fuentes:
 <li><strong>No mirar los descuentos temporales.</strong> Algunas ofertas libres solo mantienen el precio rebajado el primer año.</li>
 <li><strong>Comparar precios con y sin impuestos.</strong> Asegúrate de que comparas los dos sin impuestos o los dos con ellos.</li>
 </ul>
+
+<div class="caso">
+<strong>Caso práctico: la casa de ejemplo</strong>
+<p class="caso-nota">Es una vivienda inventada que uso en todos los artículos para que veas los números aplicados: una casa adosada de 90 m² en las afueras de Madrid, con caldera de gas, radiadores, cuatro personas y 3.500 kWh de luz al año. Todas sus cifras son supuestos.</p>
+<p>La casa de ejemplo está en el PVPC y verterá casi todo su excedente de abril a septiembre, justo cuando el precio del mercado en las horas de sol suele ser más bajo. Por eso, cuando ponga las placas, compararía su PVPC con una tarifa libre que pague el excedente a un precio fijo, haciendo la cuenta con sus propios meses de verano y de invierno.</p>
+</div>
 
 <h2 id="conclusion">Conclusión</h2>
 <p>Con placas solares, el PVPC y el mercado libre compensan el excedente de la misma forma, pero a precios distintos. En el PVPC el excedente se paga al precio del mercado al mediodía, que en verano suele ser bajo; en el mercado libre, al precio fijo de la oferta. A cambio, el kWh que compras en el PVPC fue más barato que una oferta fija típica durante buena parte de 2026. Si viertes mucho en verano o pierdes excedente, el mercado libre con un buen excedente y batería virtual suele salir mejor. Si consumes casi todo lo que produces o compras mucho en horas baratas, el PVPC puede ganar. Decide con la suma de tus doce facturas, no con un mes: esa cifra es la que acorta o alarga la <a href="/placas-solares/amortizacion-placas-solares/">amortización de las placas</a>, y la que cambia según el <a href="/placas-solares/precio-placas-solares/">precio de la instalación</a>. Y si quieres bajar la factura por otras vías, mira <a href="/ahorro-hogar/bajar-factura-luz/">cómo bajar la factura de la luz</a>.</p>

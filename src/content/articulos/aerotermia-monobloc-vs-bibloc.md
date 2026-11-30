@@ -173,5 +173,11 @@ fuentes:
 <p>Antes de pedir presupuestos, mide el espacio que tienes fuera y el hueco que podrías dejar dentro, y fíjate en la distancia entre los dos. Con esos datos, pide a cada instalador una propuesta con el tipo de equipo que recomienda y por qué, el carné con el que lo instalará y cómo protegerá las tuberías del frío. Si los dos tipos caben, la monobloc suele ser la opción más sencilla y barata. Si solo cabe la bibloc, no te preocupes: rendirá igual, y el sobrecoste de la instalación es pequeño frente al ahorro de toda su vida útil.</p>
 </div>
 
+<div class="caso">
+<strong>Caso práctico: la casa de ejemplo</strong>
+<p class="caso-nota">Es una vivienda inventada que uso en todos los artículos para que veas los números aplicados: una casa adosada de 90 m² en las afueras de Madrid, con caldera de gas, radiadores, cuatro personas y 3.500 kWh de luz al año. Todas sus cifras son supuestos.</p>
+<p>La casa de ejemplo es una adosada con patio trasero, así que tiene sitio fuera para una unidad exterior completa. Para ella elegiría un equipo monobloc: es más sencillo de instalar, no ocupa sitio dentro y no necesita frigorista. La bibloc la reservaría para un piso con un balcón pequeño.</p>
+</div>
+
 <h2 id="conclusion">Conclusión</h2>
 <p>La aerotermia monobloc y la bibloc rinden prácticamente igual; lo que cambia es dónde cabe cada una y cuánto cuesta instalarla. La monobloc lo tiene todo fuera, no ocupa sitio dentro y es más barata y sencilla de instalar, pero necesita espacio exterior y protección de las tuberías frente a las heladas. La bibloc encaja mejor en pisos con poco espacio exterior, con un módulo interior de unos 0,5-0,7 m², pero su instalación cuesta entre un 10 y un 20 % más y requiere un frigorista certificado. Elige según tu espacio y tu clima, y calcula lo que gastará con <a href="/aerotermia/consumo-aerotermia-mes/">cuánto consume la aerotermia al mes</a>. Si dudas entre aerotermia y caldera, compáralas en <a href="/aerotermia/aerotermia-vs-caldera-gas/">aerotermia o caldera de gas</a>.</p>

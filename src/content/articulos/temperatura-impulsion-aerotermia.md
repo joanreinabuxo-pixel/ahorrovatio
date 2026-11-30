@@ -189,5 +189,11 @@ fuentes:
 <p>Pide al instalador que te enseñe a cambiar la curva de calefacción y que te apunte los valores con los que la deja. Después, el primer invierno, bájala poco a poco cada pocos días hasta que notes que una habitación empieza a quedarse fresca, y súbela un grado. Es el ajuste gratuito que más dinero te va a ahorrar con la aerotermia.</p>
 </div>
 
+<div class="caso">
+<strong>Caso práctico: la casa de ejemplo</strong>
+<p class="caso-nota">Es una vivienda inventada que uso en todos los artículos para que veas los números aplicados: una casa adosada de 90 m² en las afueras de Madrid, con caldera de gas, radiadores, cuatro personas y 3.500 kWh de luz al año. Todas sus cifras son supuestos.</p>
+<p>La casa de ejemplo tiene radiadores. Si un día pone aerotermia, empezaría con el agua a 55 °C y la bajaría un grado cada semana fría mientras la casa siga a 20 °C. Si llega a 50 °C, con la referencia de este artículo de un 1,3 % por grado, gastaría alrededor de un 6,5 % menos que a 55 °C.</p>
+</div>
+
 <h2 id="conclusion">Conclusión</h2>
 <p>La temperatura de impulsión es la del agua que la aerotermia manda a la calefacción, y es el ajuste que más cambia su consumo. En la ficha de la Vaillant aroTHERM pure, el COP pasa de 5,3 con agua a 35 °C a 2,9 con agua a 55 °C, y en la media de la temporada cada grado menos ahorra alrededor de un 1,3 %. Con suelo radiante suele bastar con 30-40 °C; con radiadores, muchas casas se calientan con 45-55 °C. Ajusta la curva de calefacción y bájala poco a poco hasta la temperatura más baja que mantenga tu casa cómoda. Si todavía estás pensando en instalarla, empieza por <a href="/aerotermia/que-es-aerotermia-precio/">qué es la aerotermia y cuánto cuesta</a>.</p>

@@ -4,7 +4,7 @@ h1: "Placas solares en un piso o comunidad de vecinos: cómo hacerlo legalmente"
 descripcion: "Qué mayoría necesitas en la junta para poner placas solares en el tejado de tu comunidad, quién paga, cómo funciona el autoconsumo colectivo y los pasos del IDAE, con un ejemplo de 10 vecinos."
 categoria: placas-solares
 fecha: 2026-11-24
-actualizado: 2026-11-26
+actualizado: 2026-11-30
 publicado: true
 pilar: false
 relacionados:
@@ -181,6 +181,12 @@ fuentes:
 <div class="callout">
 <strong>Mi consejo</strong>
 <p>Antes de llevarlo a la junta, consigue tres presupuestos y una estimación de ahorro por vivienda. Con números concretos es mucho más fácil que un tercio de los vecinos se apunte, y el acta quedará clara desde el principio.</p>
+</div>
+
+<div class="caso">
+<strong>Caso práctico: la casa de ejemplo</strong>
+<p class="caso-nota">Es una vivienda inventada que uso en todos los artículos para que veas los números aplicados: una casa adosada de 90 m² en las afueras de Madrid, con caldera de gas, radiadores, cuatro personas y 3.500 kWh de luz al año. Todas sus cifras son supuestos.</p>
+<p>La casa de ejemplo tiene tejado propio, así que no necesita votación. Si fuera un piso en un bloque de 10 vecinos con cuotas iguales, bastaría con que 4 propietarios votaran a favor, porque 4 de 10 supera un tercio de los propietarios y de las cuotas. Solo pagarían esos 4, y la energía se repartiría entre ellos con coeficientes.</p>
 </div>
 
 <h2 id="conclusion">Conclusión</h2>

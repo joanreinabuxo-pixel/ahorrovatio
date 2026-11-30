@@ -4,7 +4,7 @@ h1: "Aerotermia: qué es, cuánto cuesta y cuánto se ahorra frente al gas y el 
 descripcion: "Qué es la aerotermia, cómo funciona, cuánto cuesta instalarla y cuánto gasta al año frente al gas natural, el gasóleo o los radiadores eléctricos, con datos de la OCU."
 categoria: aerotermia
 fecha: 2026-11-24
-actualizado: 2026-11-26
+actualizado: 2026-11-30
 publicado: true
 pilar: true
 relacionados:
@@ -255,6 +255,12 @@ fuentes:
 <li><strong>Empezar la obra sin el certificado energético</strong> previo y perder la deducción del IRPF.</li>
 <li><strong>Dejar la curva climática de fábrica</strong> sin ajustarla a tu casa.</li>
 </ul>
+
+<div class="caso">
+<strong>Caso práctico: la casa de ejemplo</strong>
+<p class="caso-nota">Es una vivienda inventada que uso en todos los artículos para que veas los números aplicados: una casa adosada de 90 m² en las afueras de Madrid, con caldera de gas, radiadores, cuatro personas y 3.500 kWh de luz al año. Todas sus cifras son supuestos.</p>
+<p>La casa de ejemplo calienta con gas natural. Con los datos de la OCU, cambiarse a aerotermia no le ahorraría casi nada al año (270 € frente a 256 €), y la obra cuesta del orden de 8.000 a 11.000 €. Para ella tendría sentido cuando la caldera llegue al final de su vida y, mejor aún, con placas solares que paguen parte de la luz de la bomba de calor.</p>
+</div>
 
 <h2 id="conclusion">Conclusión</h2>
 <p>La aerotermia es la forma más eficiente de calentar una casa con electricidad: da 3 o 4 kWh de calor por cada kWh de luz. Pero que sea eficiente no quiere decir que siempre compense. Frente al gasóleo o los radiadores eléctricos ahorra unos 475 € al año en el ejemplo de la OCU y se recupera en 12 a 16 años con la deducción del IRPF. Frente a una caldera de gas natural de condensación, el gasto es casi el mismo y solo tiene sentido si la caldera hay que cambiarla, si tienes placas solares o si quieres dejar el gas. Antes de decidir, mira qué combustible tienes, comprueba tus radiadores y pide un cálculo de potencia para tu casa. Y si vas a pedir la deducción, saca el certificado energético antes de empezar.</p>

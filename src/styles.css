@@ -579,3 +579,11 @@ h1 em, h2 em { color: var(--petrol); }
 .trust { font-size: .9rem; opacity: .85; margin-top: 10px; }
 .sources a { word-break: break-word; }
 .sources .consultado { color: var(--ink-mute); font-size: .88em; }
+
+.caso {
+  border: 1px solid var(--line); background: var(--card); border-radius: var(--radius);
+  padding: 20px 22px; margin: 1.5em 0; border-left: 4px solid var(--c-tarifas);
+}
+.caso p:last-child { margin-bottom: 0; }
+.caso > strong:first-child { display: block; font-family: var(--serif); font-size: 1.15rem; margin-bottom: 6px; }
+.caso .caso-nota { font-size: .9rem; color: var(--ink-mute); }

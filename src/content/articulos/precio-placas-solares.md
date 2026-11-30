@@ -4,7 +4,7 @@ h1: "Precio de las placas solares en España en 2026: cuánto cuesta y cuándo s
 descripcion: "Cuánto cuesta instalar placas solares en 2026 (unos 6.000 € una instalación tipo de 5 kWp), qué incluye el presupuesto, cómo compararlo en €/Wp y en cuántos años se paga."
 categoria: placas-solares
 fecha: 2026-11-24
-actualizado: 2026-11-26
+actualizado: 2026-11-30
 publicado: true
 pilar: true
 relacionados:
@@ -245,6 +245,12 @@ fuentes:
 <li><a href="/tarifas-luz/excedentes-placas-solares-precio/">por qué te pagan tan poco por los excedentes y cómo evitarlo</a>;</li>
 <li><a href="/tarifas-luz/factura-luz-autoconsumo/">cómo leer la factura de la luz con autoconsumo</a>.</li>
 </ul>
+
+<div class="caso">
+<strong>Caso práctico: la casa de ejemplo</strong>
+<p class="caso-nota">Es una vivienda inventada que uso en todos los artículos para que veas los números aplicados: una casa adosada de 90 m² en las afueras de Madrid, con caldera de gas, radiadores, cuatro personas y 3.500 kWh de luz al año. Todas sus cifras son supuestos.</p>
+<p>Para la casa de ejemplo calculo 8 placas de 450 Wp, es decir, 3.600 Wp. A 1,20 € por vatio pico, la referencia del InformeSolar 2025, el presupuesto rondaría los 4.320 € sin batería. Si un instalador le pidiera mucho más, dividiría su precio entre los Wp para comparar.</p>
+</div>
 
 <h2 id="conclusion">Conclusión</h2>
 <p>En 2026, una instalación tipo de 5 kWp cuesta de media unos 6.000 €, unos 1,20 € por vatio pico. Ese es el número con el que comparar: si un presupuesto se aleja mucho, pregunta por qué. Con un consumo medio y un 40 % de autoconsumo, en Madrid o Sevilla se recupera en unos 7 años sin ayudas y en algo más de 4 con la deducción del IRPF; en Bilbao tarda unos años más. Antes de firmar, pide tres presupuestos con estudio energético, comprueba que incluyen la legalización y saca el certificado energético previo si quieres la deducción.</p>

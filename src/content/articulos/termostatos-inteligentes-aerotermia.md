@@ -4,7 +4,7 @@ h1: "Termostatos inteligentes para calefacción y aerotermia: qué mirar y cuál
 descripcion: "Qué termostato inteligente te conviene según tengas caldera on/off, caldera OpenTherm o aerotermia, con tado X y Netatmo comparados y cuánto se ahorra según el IDAE."
 categoria: ahorro-hogar
 fecha: 2026-11-24
-actualizado: 2026-11-26
+actualizado: 2026-11-30
 publicado: true
 pilar: false
 relacionados:
@@ -167,6 +167,12 @@ fuentes:
 <li><strong>Subir a 25 °C para que caliente antes.</strong> La casa no se calienta más rápido; solo llegará más arriba y gastará más.</li>
 <li><strong>Olvidar la suscripción</strong> al comparar precios.</li>
 </ul>
+
+<div class="caso">
+<strong>Caso práctico: la casa de ejemplo</strong>
+<p class="caso-nota">Es una vivienda inventada que uso en todos los artículos para que veas los números aplicados: una casa adosada de 90 m² en las afueras de Madrid, con caldera de gas, radiadores, cuatro personas y 3.500 kWh de luz al año. Todas sus cifras son supuestos.</p>
+<p>La caldera de la casa de ejemplo es de 15 años y, en el supuesto, no tiene OpenTherm. Para ella bastaría un termostato inteligente de contacto (on/off) con programación horaria. El ahorro real vendría de la temperatura: de 21 a 20 °C, un 7 % menos de calefacción según el IDAE.</p>
+</div>
 
 <h2 id="conclusion">Conclusión</h2>
 <p>Un termostato inteligente no hace barata la calefacción, pero te ayuda a no gastar de más. Lo que de verdad ahorra es la temperatura: según el IDAE, cada grado de más sube el consumo alrededor de un 7 %. Antes de comprar, mira qué tienes en casa: con una caldera OpenTherm, busca un modulante; con una caldera sencilla, uno on/off; con aerotermia, empieza por el control del fabricante y ajusta bien la curva climática. Programa 20-21 °C de día y 15-17 °C de noche, y no te olvides de restar la suscripción si la tiene. Si quieres más ideas para recortar la factura, tienes la guía de <a href="/ahorro-hogar/bajar-factura-luz/">cómo bajar la factura de la luz</a>.</p>

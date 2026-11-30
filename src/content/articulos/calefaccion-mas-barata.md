@@ -198,5 +198,11 @@ fuentes:
 <p>Si tienes aire acondicionado con bomba de calor, úsalo como calefacción principal antes que cualquier radiador eléctrico. Si vas a cambiar de sistema, compara el coste total a diez años, no solo la factura de un invierno, y pide presupuestos con la instalación completa. Y si vienes de gasóleo o de radiadores eléctricos, no lo retrases: es donde más vas a ahorrar.</p>
 </div>
 
+<div class="caso">
+<strong>Caso práctico: la casa de ejemplo</strong>
+<p class="caso-nota">Es una vivienda inventada que uso en todos los artículos para que veas los números aplicados: una casa adosada de 90 m² en las afueras de Madrid, con caldera de gas, radiadores, cuatro personas y 3.500 kWh de luz al año. Todas sus cifras son supuestos.</p>
+<p>La casa de ejemplo ya tiene una caldera de gas, la segunda más barata de usar en la comparativa de la OCU (256 € al año). Mientras funcione bien, no la cambiaría. Lo que sí haría es usar un split con bomba de calor en las habitaciones que solo se calientan un rato, porque es la opción más barata de la tabla (185 € al año en un piso entero).</p>
+</div>
+
 <h2 id="conclusion">Conclusión</h2>
 <p>En un piso, la calefacción más barata de usar es la bomba de calor aire-aire, con unos 185 € al año en el ejemplo de la OCU, seguida del gas natural de condensación (256 €) y la aerotermia (270 €). Las más caras son el gasóleo y los radiadores eléctricos, con unos 746-747 €. Sumando la instalación a diez años, la aire-aire y el gas quedan muy por delante; la aerotermia solo se acerca con ayudas o si aprovechas también el agua caliente y el frío. Si ya tienes un sistema caro, cambiarlo se paga en pocos años; si tienes gas moderno, quizá no te compense cambiar. Para ver cuánto gastas tú, empieza por <a href="/aerotermia/que-es-aerotermia-precio/">qué es la aerotermia y cuánto cuesta</a> y revisa tu factura con calma.</p>

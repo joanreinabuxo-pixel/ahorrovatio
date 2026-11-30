@@ -4,7 +4,7 @@ h1: "Bonificación del IBI por placas solares en Madrid y municipios cercanos (2
 descripcion: "Cuánto descuento en el IBI dan Madrid capital, Las Rozas, Alcobendas, Móstoles, Fuenlabrada y otros municipios por instalar placas solares en 2026: porcentaje, años, topes y plazos."
 categoria: subvenciones
 fecha: 2026-11-24
-actualizado: 2026-11-26
+actualizado: 2026-11-30
 publicado: true
 pilar: false
 relacionados:
@@ -167,6 +167,12 @@ fuentes:
 <li><strong>No guardar la factura desglosada</strong>, que sirve para comprobar los topes.</li>
 <li><strong>Olvidar el certificado energético previo</strong> y perder la deducción del IRPF, que es la ayuda más grande.</li>
 </ul>
+<div class="caso">
+<strong>Caso práctico: la casa de ejemplo</strong>
+<p class="caso-nota">Es una vivienda inventada que uso en todos los artículos para que veas los números aplicados: una casa adosada de 90 m² en las afueras de Madrid, con caldera de gas, radiadores, cuatro personas y 3.500 kWh de luz al año. Todas sus cifras son supuestos.</p>
+<p>La casa de ejemplo está en las afueras de Madrid. Si estuviera en Madrid capital, la bonificación sería del 50 % de sus 450 € de IBI durante 5 años: 225 € × 5 = 1.125 €. Sus placas cuestan 4.320 €, así que no llega a los topes de la ordenanza. Si estuviera en otro municipio, buscaría su ordenanza fiscal, porque el porcentaje y los años cambian.</p>
+</div>
+
 <h2 id="conclusion">Conclusión</h2>
 <p>Si vives en Madrid capital, poner placas solares te descuenta la mitad del IBI durante 5 años, o 7 si añades baterías, siempre que presentes el título urbanístico antes de la obra y pidas la bonificación. En el resto de la Comunidad las reglas cambian mucho: del 25 % al 50 % y de 1 a 5 años, con plazos de solicitud que a veces terminan el 31 de diciembre. Busca la ordenanza de 2026 de tu municipio antes de firmar el presupuesto, guarda la factura y presenta la solicitud en cuanto tengas el registro. Para saber cuánto te costará la instalación, mira el <a href="/placas-solares/precio-placas-solares/">precio de las placas solares en 2026</a>.</p>
 <p><em>Este artículo es informativo. Las ordenanzas fiscales cambian cada año: confirma siempre los datos en la sede electrónica de tu ayuntamiento.</em></p>

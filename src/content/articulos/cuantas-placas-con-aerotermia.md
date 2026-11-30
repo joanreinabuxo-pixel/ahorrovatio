@@ -4,7 +4,7 @@ h1: "Cuántas placas solares necesito si tengo aerotermia: cálculo con ejemplo"
 descripcion: "Cómo calcular cuántas placas solares necesitas con aerotermia: consumo de la bomba de calor, producción por kWp según PVGIS, ejemplo en Madrid y por qué en invierno no lo cubren todo."
 categoria: placas-solares
 fecha: 2026-11-24
-actualizado: 2026-11-26
+actualizado: 2026-11-30
 publicado: true
 pilar: false
 relacionados:
@@ -186,6 +186,12 @@ fuentes:
 <div class="callout">
 <strong>Mi consejo</strong>
 <p>Calcula las placas con el consumo real de tu casa más el de la aerotermia, y no con el objetivo de cubrir el invierno. Después, programa el agua caliente en las horas de sol: es lo que más partido saca a las dos instalaciones juntas.</p>
+</div>
+
+<div class="caso">
+<strong>Caso práctico: la casa de ejemplo</strong>
+<p class="caso-nota">Es una vivienda inventada que uso en todos los artículos para que veas los números aplicados: una casa adosada de 90 m² en las afueras de Madrid, con caldera de gas, radiadores, cuatro personas y 3.500 kWh de luz al año. Todas sus cifras son supuestos.</p>
+<p>La casa de ejemplo es justo el caso de este artículo: 90 m² cerca de Madrid y 3.500 kWh al año. Como tiene radiadores, la aerotermia le sumaría unos 1.906 kWh, hasta unos 5.406 kWh en total. Por eso, para ella elegiría 8 placas de 450 Wp (3,6 kWp), sabiendo que en enero las placas solo cubrirán una parte de la calefacción.</p>
 </div>
 
 <h2 id="conclusion">Conclusión</h2>

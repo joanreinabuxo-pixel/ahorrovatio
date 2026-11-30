@@ -4,7 +4,7 @@ h1: "Cómo bajar la potencia contratada (P1 y P2) para ahorrar en la luz"
 descripcion: "Cuánto ahorras al bajar la potencia contratada en 2026, cuánto cuesta el cambio, cómo calcular la potencia que necesitas, la diferencia entre P1 y P2 y los pasos para pedirlo sin que salte el interruptor."
 categoria: tarifas-luz
 fecha: 2026-11-26
-actualizado: 2026-11-26
+actualizado: 2026-11-30
 publicado: true
 pilar: false
 relacionados:
@@ -206,6 +206,12 @@ fuentes:
 <div class="callout">
 <strong>Mi consejo</strong>
 <p>Antes de llamar, entra en el área de clientes de tu distribuidora y apunta la potencia máxima que has usado cada mes del último año. Pide unos 0,5 kW por encima de esa cifra. Es la forma más segura de ahorrar sin que te salte el interruptor y sin gastar tu único cambio del año.</p>
+</div>
+
+<div class="caso">
+<strong>Caso práctico: la casa de ejemplo</strong>
+<p class="caso-nota">Es una vivienda inventada que uso en todos los artículos para que veas los números aplicados: una casa adosada de 90 m² en las afueras de Madrid, con caldera de gas, radiadores, cuatro personas y 3.500 kWh de luz al año. Todas sus cifras son supuestos.</p>
+<p>La casa de ejemplo tiene 4,6 kW. Si el máximo que marca su contador nunca pasara de 3 kW, bajar a 3,45 kW le ahorraría unos 50 € al año con impuestos, como en el ejemplo de este artículo. Pero como estudia pasarse a aerotermia, que suele pedir unos 5,75 kW, no la bajaría ahora: tendría que volver a subirla y pagar el cambio dos veces.</p>
 </div>
 
 <h2 id="conclusion">Conclusión</h2>

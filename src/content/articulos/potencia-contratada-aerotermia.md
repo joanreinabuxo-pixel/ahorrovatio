@@ -4,7 +4,7 @@ h1: "Qué potencia eléctrica contratar si instalas aerotermia"
 descripcion: "Cuánta potencia eléctrica necesita una aerotermia, por qué no es lo mismo que su potencia térmica, cuánto cuesta subir la potencia contratada, cuánto se paga al año por cada kW y cómo ajustarla con P1 y P2."
 categoria: aerotermia
 fecha: 2026-11-26
-actualizado: 2026-11-26
+actualizado: 2026-11-30
 publicado: true
 pilar: false
 relacionados:
@@ -194,6 +194,12 @@ fuentes:
 <div class="callout">
 <strong>Mi consejo</strong>
 <p>Pide al instalador, antes de firmar, que te diga por escrito el consumo eléctrico máximo del equipo con la resistencia incluida y la potencia que recomienda contratar. Con esos dos datos y lo que usas a la vez en casa, sabrás si te toca subir la potencia y cuánto te costará al año.</p>
+</div>
+
+<div class="caso">
+<strong>Caso práctico: la casa de ejemplo</strong>
+<p class="caso-nota">Es una vivienda inventada que uso en todos los artículos para que veas los números aplicados: una casa adosada de 90 m² en las afueras de Madrid, con caldera de gas, radiadores, cuatro personas y 3.500 kWh de luz al año. Todas sus cifras son supuestos.</p>
+<p>La casa de ejemplo tiene 4,6 kW contratados. Con una aerotermia que pida 3 o 4 kW eléctricos, más el horno o la vitrocerámica, lo prudente sería subir a 5,75 kW. Con los precios de este artículo, el cambio costaría unos 53 € una sola vez (1,15 kW × 46 €) y unos 49 € más al año (1,15 × 43 €).</p>
 </div>
 
 <h2 id="conclusion">Conclusión</h2>

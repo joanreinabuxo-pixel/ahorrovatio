@@ -4,7 +4,7 @@ h1: "Ayudas para placas solares y aerotermia en 2026: IRPF, IBI, ICIO, CAE y com
 descripcion: "Todas las ayudas para placas solares y aerotermia en 2026: deducción del IRPF, bonificaciones del IBI y del ICIO, certificados de ahorro (CAE) y ayudas autonómicas."
 categoria: subvenciones
 fecha: 2026-11-24
-actualizado: 2026-11-26
+actualizado: 2026-11-30
 publicado: true
 pilar: true
 relacionados:
@@ -223,6 +223,12 @@ fuentes:
 <li><strong>Dar por hecho que una ayuda autonómica sigue abierta.</strong> Comprueba la convocatoria oficial.</li>
 <li><strong>Contar con la deducción sin mirar tu cuota del IRPF.</strong> Si pagas pocos impuestos, la deducción real puede ser menor.</li>
 </ul>
+
+<div class="caso">
+<strong>Caso práctico: la casa de ejemplo</strong>
+<p class="caso-nota">Es una vivienda inventada que uso en todos los artículos para que veas los números aplicados: una casa adosada de 90 m² en las afueras de Madrid, con caldera de gas, radiadores, cuatro personas y 3.500 kWh de luz al año. Todas sus cifras son supuestos.</p>
+<p>Sumo las ayudas para las 8 placas de la casa de ejemplo (4.320 €, más 300 € de certificados), suponiendo que está en Madrid capital:</p><ul><li>IRPF del 40 %: 4.620 × 40 % = 1.848 €.</li><li>IBI: 50 % de 450 € durante 5 años = 1.125 €.</li><li>ICIO: con un 4 % supuesto (173 €) y un 95 % de bonificación, se ahorra unos 164 €.</li></ul><p>En total, unos 3.137 € de ayudas sobre 4.620 €. Los CAE no entran, porque la fotovoltaica no tiene ficha residencial.</p>
+</div>
 
 <h2 id="conclusion">Conclusión</h2>
 <p>Las ayudas pueden pagar más de la mitad de una instalación de placas solares, pero solo si las pides en el orden correcto. La deducción del IRPF es la más grande y la más fácil de perder: sin el certificado energético previo, o pagando en efectivo, no hay deducción. El IBI y el ICIO dependen de tu ayuntamiento, así que lee la ordenanza antes de presentar la obra. Los CAE sirven sobre todo para la aerotermia, y las ayudas autonómicas abren y cierran cada año. Antes de firmar un presupuesto, saca el certificado inicial, apunta los plazos de tu municipio y pide al instalador que lo incluya todo por escrito. Si todavía estás decidiendo el tamaño, empieza por el <a href="/placas-solares/precio-placas-solares/">precio de las placas solares en 2026</a> o por <a href="/aerotermia/que-es-aerotermia-precio/">qué es la aerotermia y cuánto cuesta</a>.</p>

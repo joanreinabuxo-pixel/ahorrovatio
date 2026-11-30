@@ -4,7 +4,7 @@ h1: "Ayudas para aerotermia por comunidad autónoma en 2026: qué hay abierto y 
 descripcion: "Las ayudas autonómicas para instalar aerotermia en 2026, comprobadas en los boletines oficiales: Andalucía, Navarra, Galicia y País Vasco, con importes, plazos y cómo combinarlas con el IRPF."
 categoria: subvenciones
 fecha: 2026-11-24
-actualizado: 2026-11-26
+actualizado: 2026-11-30
 publicado: true
 pilar: false
 relacionados:
@@ -177,6 +177,12 @@ fuentes:
 <div class="callout">
 <strong>Mi consejo</strong>
 <p>Primero mira si tu comunidad tiene una convocatoria abierta en su boletín oficial. Si no la hay y la obra es en tu vivienda, no esperes: asegura la deducción del IRPF antes de que acabe 2026 y suma los CAE si tu instalador los tramita.</p>
+</div>
+
+<div class="caso">
+<strong>Caso práctico: la casa de ejemplo</strong>
+<p class="caso-nota">Es una vivienda inventada que uso en todos los artículos para que veas los números aplicados: una casa adosada de 90 m² en las afueras de Madrid, con caldera de gas, radiadores, cuatro personas y 3.500 kWh de luz al año. Todas sus cifras son supuestos.</p>
+<p>La casa de ejemplo está en la Comunidad de Madrid, y no he podido comprobar en el boletín oficial una convocatoria abierta para aerotermia. Así que haría la cuenta solo con las ayudas estatales: con una obra de 10.700 €, la deducción del IRPF del 40 % llega al máximo de 3.000 €, y los CAE sumarían algo más. Antes de firmar, volvería a mirar la web de la Comunidad por si se abre una convocatoria nueva.</p>
 </div>
 
 <h2 id="conclusion">Conclusión</h2>

@@ -4,7 +4,7 @@ h1: "Tarifas de luz con compensación de excedentes en 2026: cómo funcionan y c
 descripcion: "Cómo funciona la compensación de excedentes, PVPC o mercado libre, qué precios mirar y un ejemplo con una tarifa real para elegir la mejor tarifa si tienes placas."
 categoria: tarifas-luz
 fecha: 2026-11-24
-actualizado: 2026-11-26
+actualizado: 2026-11-30
 publicado: true
 pilar: true
 relacionados:
@@ -247,6 +247,12 @@ fuentes:
 <li><strong>Poner más placas para tener más excedente.</strong> Con el tope mensual, el excedente extra se pierde. Dimensiona según tu consumo.</li>
 </ul>
 <p>Si estás pensando en instalar, recuerda que además del ahorro en la factura existen la <a href="/subvenciones/deduccion-irpf-placas-solares/">deducción del IRPF</a> y, en muchos municipios, la <a href="/subvenciones/bonificacion-ibi-placas-solares-madrid/">bonificación del IBI</a>.</p>
+
+<div class="caso">
+<strong>Caso práctico: la casa de ejemplo</strong>
+<p class="caso-nota">Es una vivienda inventada que uso en todos los artículos para que veas los números aplicados: una casa adosada de 90 m² en las afueras de Madrid, con caldera de gas, radiadores, cuatro personas y 3.500 kWh de luz al año. Todas sus cifras son supuestos.</p>
+<p>En la casa de ejemplo, cada kWh de sus placas que usa en el momento le ahorra 0,1849 €, y cada kWh que vierte le descuenta 0,06 €, con los precios de Endesa Solar Plus sin impuestos. Por eso, al elegir tarifa, miraría primero el precio del kWh comprado y después el del excedente, y movería al mediodía todo el consumo que pueda.</p>
+</div>
 
 <h2 id="conclusion">Conclusión</h2>
 <p>Con placas solares, la mejor tarifa no es la que más paga por el excedente, sino la que te deja la factura más baja en todo el año. En invierno manda el precio del kWh que compras; en verano, el precio del excedente y el tope mensual, que hace que se pierda lo que sobra. Compara las ofertas con tus doce facturas reales, no con un mes suelto, y fíjate en la potencia, que nunca se compensa. Si pierdes excedente varios meses, mueve consumos a las horas de sol antes de pagar por una batería. Y si todavía estás pensando en instalar, tienes los números en el <a href="/placas-solares/precio-placas-solares/">precio de las placas solares en 2026</a> y los trucos para el resto de la casa en <a href="/ahorro-hogar/bajar-factura-luz/">cómo bajar la factura de la luz</a>.</p>

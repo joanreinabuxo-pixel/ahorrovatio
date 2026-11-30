@@ -4,7 +4,7 @@ h1: "Cuánto cuesta instalar aerotermia en una casa de 120 m²"
 descripcion: "Qué potencia necesita una casa de 120 m², cuánto cuesta instalar la aerotermia según la OCU, qué sube el presupuesto, cuánto gastará al año y qué ayudas lo rebajan."
 categoria: aerotermia
 fecha: 2026-11-24
-actualizado: 2026-11-26
+actualizado: 2026-11-30
 publicado: true
 pilar: false
 relacionados:
@@ -193,6 +193,12 @@ fuentes:
 <div class="callout">
 <strong>Mi consejo</strong>
 <p>Pide al menos tres presupuestos con las partidas separadas y el cálculo de potencia por escrito. Y haz el certificado energético antes de empezar la obra: sin él, pierdes la deducción.</p>
+</div>
+
+<div class="caso">
+<strong>Caso práctico: la casa de ejemplo</strong>
+<p class="caso-nota">Es una vivienda inventada que uso en todos los artículos para que veas los números aplicados: una casa adosada de 90 m² en las afueras de Madrid, con caldera de gas, radiadores, cuatro personas y 3.500 kWh de luz al año. Todas sus cifras son supuestos.</p>
+<p>La casa de ejemplo tiene 90 m², así que con la guía de la OCU le bastaría un equipo de unos 8 kW (recomendado hasta 140 m²). Con un presupuesto entre 8.000 y 10.700 €, la deducción del IRPF del 40 % le quitaría 3.000 € en los dos casos, porque la base máxima del tramo es de 7.500 €. Le sumaría lo que haya que adaptar en los radiadores.</p>
 </div>
 
 <h2 id="conclusion">Conclusión</h2>

@@ -184,5 +184,11 @@ fuentes:
 <p>Pide a cada instalador que calcule la producción anual con la orientación y la inclinación reales de tu tejado, no con un tejado ideal al sur. Compara esa cifra con tu consumo y con las horas en que lo usas. Un tejado este-oeste bien aprovechado puede darte el mismo ahorro que uno al sur, y no tienes que pagar estructuras especiales ni arriesgarte con el viento.</p>
 </div>
 
+<div class="caso">
+<strong>Caso práctico: la casa de ejemplo</strong>
+<p class="caso-nota">Es una vivienda inventada que uso en todos los artículos para que veas los números aplicados: una casa adosada de 90 m² en las afueras de Madrid, con caldera de gas, radiadores, cuatro personas y 3.500 kWh de luz al año. Todas sus cifras son supuestos.</p>
+<p>La casa de ejemplo tiene un faldón orientado al sur, así que aprovecha el 100 % de referencia. Si su tejado diera al este y al oeste, con los porcentajes de este artículo perdería entre un 5 y un 15 % de producción con las mismas 8 placas, y lo compensaría con una placa más. A cambio, repartiría mejor la producción a lo largo del día.</p>
+</div>
+
 <h2 id="conclusion">Conclusión</h2>
 <p>El sur es la mejor orientación, pero no la única buena. Al sureste o suroeste se pierde muy poco, y al este o al oeste se produce entre el 85 y el 95 % que al sur según 1KOMMA5°. Solo el norte se desaconseja. La inclinación importa menos todavía: con la pendiente del tejado suele bastar. En un ejemplo de 4 kWp en Madrid, un tejado este-oeste pierde unos 300-970 kWh al año, que se compensan con una placa más, y a cambio reparte la producción entre la mañana y la tarde. Pide siempre el cálculo con tu tejado real y revisa el <a href="/placas-solares/precio-placas-solares/">precio de las placas solares</a> y los pasos para <a href="/placas-solares/legalizar-placas-solares/">legalizar la instalación</a>.</p>

@@ -199,5 +199,11 @@ fuentes:
 <p>No preguntes al instalador qué marca es la mejor: pregúntale qué modelo exacto te pone, qué SCOP tiene a la temperatura del agua de tu casa y qué potencia da con la temperatura más baja de tu zona. Pide al menos dos presupuestos con marcas distintas y compáralos con la tabla de este artículo. Si un instalador solo trabaja con una marca y no sabe darte estos datos, sigue buscando.</p>
 </div>
 
+<div class="caso">
+<strong>Caso práctico: la casa de ejemplo</strong>
+<p class="caso-nota">Es una vivienda inventada que uso en todos los artículos para que veas los números aplicados: una casa adosada de 90 m² en las afueras de Madrid, con caldera de gas, radiadores, cuatro personas y 3.500 kWh de luz al año. Todas sus cifras son supuestos.</p>
+<p>Para la casa de ejemplo buscaría equipos de unos 8 kW, el tamaño que la OCU orienta para su superficie. Como modelo de referencia miraría el Panasonic Aquarea L-Serie de 8 kW que la OCU analizó en 2024 (5.500 €). Pero antes que la marca, compararía el rendimiento a la temperatura de su zona, el ruido de la unidad exterior y que haya servicio técnico cerca.</p>
+</div>
+
 <h2 id="conclusion">Conclusión</h2>
 <p>No existe una mejor marca de aerotermia para todos: la OCU analiza modelos, y sus resultados cambian según el clima. En su análisis de 2024 destacó el Ariston Nimbus Compact, sobresaliente en climas cálidos, y el Panasonic Aquarea L-Serie, correcto sobre todo en climas templados, por unos 5.300 y 5.500 € el equipo. Daikin, Mitsubishi Electric, Panasonic, Vaillant, Saunier Duval, LG, Samsung y otras tienen equipos buenos; lo que decide es el rendimiento del modelo exacto a la temperatura de tu zona, su ruido, el servicio técnico y la calidad de la instalación. Antes de elegir, repasa las <a href="/aerotermia/aerotermia-ventajas-desventajas/">ventajas y desventajas de la aerotermia</a> y las <a href="/subvenciones/ayudas-placas-solares-aerotermia/">ayudas disponibles</a>.</p>

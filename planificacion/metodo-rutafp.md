@@ -37,7 +37,7 @@ Una cosa de Ruta FP que **no** copiamos: el «nosotros» editorial del cuerpo. A
    - «Cuándo compensa / cuándo no»;
    - «Errores frecuentes»;
    - una o dos líneas «Te puede interesar:» con enlace.
-6. Bloques «En mi casa:» solo si JOAN aporta la experiencia (nunca inventada). Mientras tanto, «Mi consejo» basado en datos.
+6. Bloque «Caso práctico: la casa de ejemplo» (`<div class="caso">`, justo antes de la Conclusión), con la vivienda inventada y fija de `/mnt/project-files/ahorrovatio/casa-ejemplo.md`: casa adosada de 90 m² cerca de Madrid, gas, radiadores, 4 personas, 3.500 kWh. Siempre con la frase que avisa de que es una vivienda inventada y de que sus cifras son supuestos. Decisión de JOAN del 30/11/2026: no quiere contar su experiencia; nunca presentar la casa como suya. Además, «Mi consejo» basado en datos.
 7. H2 «Conclusión» (3-5 frases con la decisión práctica).
 8. 6 preguntas frecuentes en el frontmatter (`faq`).
 9. Mínimo 5 fuentes oficiales con enlace y fecha.

@@ -4,7 +4,7 @@ h1: "Deducción del IRPF por instalar placas solares o aerotermia: 20 %, 40 % y 
 descripcion: "Requisitos para deducir el 20 %, 40 % o 60 % en la Renta por placas solares, aerotermia o aislamiento: plazos de 2026 y 2027, base máxima, certificados y ejemplos."
 categoria: subvenciones
 fecha: 2026-11-24
-actualizado: 2026-11-26
+actualizado: 2026-11-30
 publicado: true
 pilar: false
 relacionados:
@@ -157,6 +157,12 @@ fuentes:
 <li>Dejar el certificado final para enero de 2027: para los tramos del 20 % y el 40 % debe estar expedido antes del 1 de enero de 2027.</li>
 </ul>
 <p>Además de la deducción del IRPF, muchos ayuntamientos rebajan el IBI a quien instala placas. Si vives en la Comunidad de Madrid, mira la <a href="/subvenciones/bonificacion-ibi-placas-solares-madrid/">bonificación del IBI en Madrid y municipios cercanos</a>.</p>
+
+<div class="caso">
+<strong>Caso práctico: la casa de ejemplo</strong>
+<p class="caso-nota">Es una vivienda inventada que uso en todos los artículos para que veas los números aplicados: una casa adosada de 90 m² en las afueras de Madrid, con caldera de gas, radiadores, cuatro personas y 3.500 kWh de luz al año. Todas sus cifras son supuestos.</p>
+<p>En la casa de ejemplo, la obra de las placas son 4.320 €, más 300 € de los dos certificados energéticos (supuesto). Si el certificado posterior muestra una reducción del 30 % de energía primaria no renovable, le toca el tramo del 40 %: 4.620 × 40 % = 1.848 € menos en la Renta, siempre que la cuota estatal llegue. Todo pagado por transferencia y antes del 31 de diciembre de 2026.</p>
+</div>
 
 <h2 id="conclusion">Conclusión</h2>
 <p>La deducción del IRPF puede devolverte el 20 %, el 40 % o el 60 % de lo que pagues por placas solares, aerotermia o aislamiento, pero solo si la mejora queda acreditada con dos certificados energéticos, uno antes y otro después de la obra. Para tu vivienda, los tramos del 20 % y el 40 % exigen pagar dentro de 2026 y tener el certificado final antes del 1 de enero de 2027; para los edificios, el 60 % llega a 2027. Encarga el certificado inicial antes de firmar con el instalador, paga siempre por banco y guarda las facturas y los justificantes de registro. Si tienes dudas sobre tu caso concreto, consulta con un asesor fiscal.</p>

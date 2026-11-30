@@ -4,7 +4,7 @@ h1: "Qué electrodomésticos gastan más luz (tabla con euros al año)"
 descripcion: "Los electrodomésticos que más luz gastan en casa, con su consumo medio en kWh y lo que cuestan al año en euros, cómo calcular el tuyo y qué hacer para que gasten menos."
 categoria: ahorro-hogar
 fecha: 2026-11-24
-actualizado: 2026-11-26
+actualizado: 2026-11-30
 publicado: true
 pilar: false
 relacionados:
@@ -183,6 +183,12 @@ fuentes:
 <div class="callout">
 <strong>Mi consejo</strong>
 <p>Empieza por la nevera: comprueba la temperatura, déjale espacio detrás y descongélala si tiene hielo. Son tres gestos gratis en el aparato que más gasta de casi todas las casas.</p>
+</div>
+
+<div class="caso">
+<strong>Caso práctico: la casa de ejemplo</strong>
+<p class="caso-nota">Es una vivienda inventada que uso en todos los artículos para que veas los números aplicados: una casa adosada de 90 m² en las afueras de Madrid, con caldera de gas, radiadores, cuatro personas y 3.500 kWh de luz al año. Todas sus cifras son supuestos.</p>
+<p>En la casa de ejemplo, el frigorífico combi tiene 12 años. Si gasta lo que la media del IDAE, unos 1.200 kWh al año, son unos 222 € con el precio de 0,1849 €/kWh. Es el aparato que miraría primero. La secadora iría después: cada uno de los electrodomésticos que le siguen gasta entre 45 y 51 € al año en los datos del IDAE.</p>
 </div>
 
 <h2 id="conclusion">Conclusión</h2>

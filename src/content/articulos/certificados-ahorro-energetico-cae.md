@@ -4,7 +4,7 @@ h1: "Certificados de Ahorro Energético (CAE): qué son, quién te paga y cuánt
 descripcion: "Cómo funcionan los CAE en 2026: 1 CAE es 1 kWh ahorrado, qué obras de casa los generan (aerotermia sí, placas solares no), quién los tramita, plazos y un cálculo de cuánto puedes cobrar."
 categoria: subvenciones
 fecha: 2026-11-24
-actualizado: 2026-11-26
+actualizado: 2026-11-30
 publicado: true
 pilar: false
 relacionados:
@@ -177,6 +177,12 @@ fuentes:
 <div class="callout">
 <strong>Mi consejo</strong>
 <p>Si vas a cambiar la caldera por aerotermia, pide al menos tres ofertas de CAE antes de empezar la obra y compáralas por la misma unidad. Es dinero que muchas personas dejan sin cobrar por no saber que existe.</p>
+</div>
+
+<div class="caso">
+<strong>Caso práctico: la casa de ejemplo</strong>
+<p class="caso-nota">Es una vivienda inventada que uso en todos los artículos para que veas los números aplicados: una casa adosada de 90 m² en las afueras de Madrid, con caldera de gas, radiadores, cuatro personas y 3.500 kWh de luz al año. Todas sus cifras son supuestos.</p>
+<p>Las placas de la casa de ejemplo no generan CAE, porque la fotovoltaica no tiene ficha residencial. Si un día cambiara la caldera de gas por aerotermia, sí entraría en la ficha RES060. Con el supuesto del ejemplo de este artículo, 8.000 kWh de ahorro a 0,09 € por kWh, serían unos 720 €. Pediría al menos tres ofertas antes de firmar.</p>
 </div>
 
 <h2 id="conclusion">Conclusión</h2>

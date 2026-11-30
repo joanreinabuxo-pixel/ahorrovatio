@@ -4,7 +4,7 @@ h1: "Legalizar placas solares en España: boletín, CIE y trámites paso a paso"
 descripcion: "Los trámites para legalizar unas placas solares en casa: memoria técnica, permiso municipal e ICIO, permisos de acceso, certificado de instalación eléctrica (CIE), registro y compensación de excedentes, según la guía del IDAE."
 categoria: placas-solares
 fecha: 2026-11-24
-actualizado: 2026-11-26
+actualizado: 2026-11-30
 publicado: true
 pilar: false
 relacionados:
@@ -180,6 +180,12 @@ fuentes:
 <div class="callout">
 <strong>Mi consejo</strong>
 <p>Pide que el presupuesto del instalador incluya por escrito toda la legalización: memoria técnica, CAU, CIE y la gestión con la distribuidora. Tú encárgate de dos cosas que nadie hará por ti: comprobar el permiso de tu ayuntamiento y pedir las bonificaciones del ICIO y del IBI.</p>
+</div>
+
+<div class="caso">
+<strong>Caso práctico: la casa de ejemplo</strong>
+<p class="caso-nota">Es una vivienda inventada que uso en todos los artículos para que veas los números aplicados: una casa adosada de 90 m² en las afueras de Madrid, con caldera de gas, radiadores, cuatro personas y 3.500 kWh de luz al año. Todas sus cifras son supuestos.</p>
+<p>Las placas de la casa de ejemplo tienen 3,6 kWp, con excedentes y en suelo urbanizado. Le basta con la memoria técnica del instalador y no necesita permisos de acceso y conexión. El CIE lo presenta el instalador, y el registro lo hace la comunidad autónoma de oficio. En el ayuntamiento, con un ICIO supuesto del 4 % (173 €) y una bonificación del 95 %, pagaría unos 9 €.</p>
 </div>
 
 <h2 id="conclusion">Conclusión</h2>

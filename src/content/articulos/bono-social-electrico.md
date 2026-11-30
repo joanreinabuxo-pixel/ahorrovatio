@@ -4,7 +4,7 @@ h1: "Bono social eléctrico 2026: requisitos, descuentos del 42,5 % y 57,5 % y c
 descripcion: "Quién puede pedir el bono social de la luz en 2026, los límites de renta en euros según el IPREM, los descuentos del 42,5 % y el 57,5 % hasta el 31 de diciembre, cómo solicitarlo y qué cambia en 2027."
 categoria: tarifas-luz
 fecha: 2026-11-26
-actualizado: 2026-11-26
+actualizado: 2026-11-30
 publicado: true
 pilar: false
 relacionados:
@@ -196,6 +196,12 @@ fuentes:
 <li><strong>Pensar que no hay límite de consumo.</strong> La energía que pasa del límite anual se paga sin descuento.</li>
 <li><strong>Dejar pasar diciembre.</strong> Los descuentos del 42,5 % y el 57,5 % están previstos solo hasta el 31 de diciembre de 2026, y tener el bono ese día es lo que da derecho al bono social térmico del año siguiente.</li>
 </ul>
+
+<div class="caso">
+<strong>Caso práctico: la casa de ejemplo</strong>
+<p class="caso-nota">Es una vivienda inventada que uso en todos los artículos para que veas los números aplicados: una casa adosada de 90 m² en las afueras de Madrid, con caldera de gas, radiadores, cuatro personas y 3.500 kWh de luz al año. Todas sus cifras son supuestos.</p>
+<p>La casa de ejemplo cumple dos requisitos: tiene el PVPC con una comercializadora de referencia y menos de 10 kW de potencia. Lo que decide es la renta: en el supuesto, los ingresos de la familia pasan de los límites, así que no tendría derecho. Si los ingresos bajaran, por ejemplo por un paro, lo primero que haría es volver a comprobar los límites de este artículo.</p>
+</div>
 
 <h2 id="conclusion">Conclusión</h2>
 <p>El bono social eléctrico rebaja la factura un 42,5 % a los consumidores vulnerables y un 57,5 % a los severos hasta el 31 de diciembre de 2026, y a partir de 2027 está previsto que vuelva al 35 % y el 50 %. Pueden pedirlo los hogares con renta baja (12.600 € para una persona sola, más según el tamaño del hogar), las familias numerosas, los perceptores del ingreso mínimo vital y los pensionistas con la pensión mínima. Hace falta tener el PVPC con una comercializadora de referencia, 10 kW o menos y que sea tu vivienda habitual. Si crees que cumples, pídelo ya: tenerlo el 31 de diciembre también te da el bono social térmico. Y si no cumples, revisa otras formas de pagar menos en la guía de <a href="/tarifas-luz/tarifas-luz-compensacion-excedentes/">tarifas de luz</a>.</p>
