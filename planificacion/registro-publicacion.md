@@ -4,3 +4,4 @@ Cada línea es un artículo que la publicación diaria ha sacado (fecha · slug)
 
 | Fecha | Slug |
 |---|---|
+| 2026-11-30 | placas-450w-vs-550w |
