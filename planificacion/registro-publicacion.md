@@ -6,3 +6,4 @@ Cada línea es un artículo que la publicación diaria ha sacado (fecha · slug)
 |---|---|
 | 2026-11-30 | placas-450w-vs-550w |
 | 2026-12-01 | microinversores-vs-inversor-string |
+| 2026-12-02 | orientacion-placas-solares |
