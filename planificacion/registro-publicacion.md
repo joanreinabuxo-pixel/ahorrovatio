@@ -8,3 +8,4 @@ Cada línea es un artículo que la publicación diaria ha sacado (fecha · slug)
 | 2026-12-01 | microinversores-vs-inversor-string |
 | 2026-12-02 | orientacion-placas-solares |
 | 2026-12-03 | vida-util-placas-solares |
+| 2026-12-04 | limpiar-placas-solares |
