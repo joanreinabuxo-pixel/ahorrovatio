@@ -11,3 +11,4 @@ Cada línea es un artículo que la publicación diaria ha sacado (fecha · slug)
 | 2026-12-04 | limpiar-placas-solares |
 | 2026-12-07 | aerotermia-monobloc-vs-bibloc |
 | 2026-12-08 | aerotermia-ventajas-desventajas |
+| 2026-12-09 | calefaccion-mas-barata |
