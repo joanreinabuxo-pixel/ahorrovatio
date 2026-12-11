@@ -13,3 +13,4 @@ Cada línea es un artículo que la publicación diaria ha sacado (fecha · slug)
 | 2026-12-08 | aerotermia-ventajas-desventajas |
 | 2026-12-09 | calefaccion-mas-barata |
 | 2026-12-10 | aerotermia-acs-vs-integral |
+| 2026-12-11 | mejores-marcas-aerotermia |
