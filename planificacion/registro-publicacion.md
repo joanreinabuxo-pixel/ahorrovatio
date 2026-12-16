@@ -16,3 +16,4 @@ Cada línea es un artículo que la publicación diaria ha sacado (fecha · slug)
 | 2026-12-11 | mejores-marcas-aerotermia |
 | 2026-12-14 | ruido-aerotermia |
 | 2026-12-15 | temperatura-impulsion-aerotermia |
+| 2026-12-16 | tarifa-indexada-luz |
